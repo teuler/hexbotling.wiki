@@ -25,6 +25,7 @@ Die genauen Bezeichnungen aller Teile sind [unten](https://github.com/teuler/hex
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
 
+Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) gezeigt; das fertige Bein sieht so aus:
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
 
