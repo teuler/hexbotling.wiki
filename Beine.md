@@ -21,7 +21,7 @@ Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Ser
 
 Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_Tibia + Tarsus_). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2.5 Schrauben und zwei Kugellager. 
 
-Alle Teile sind [unten]() aufgelisted und hier gezeigt:
+Die genauen Bezeichnungen aller Teile sind [unten](https://github.com/teuler/hexbotling/wiki/Beine#material) aufgelistet und hier gezeigt:
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
 
