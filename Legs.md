@@ -20,7 +20,7 @@ The elements of one leg are connected with one clamp each, which is mounted on t
 
 ## Assembly
 
-First, print the [servo holder](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) for _coxa_ and _femur_, as well as the parts for two braces ([top](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [bottom](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) and the [foot](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_tibia + tarsus_). This requires two servos and the screws that come with the servo, plus some M2 machine screws including nuts and two ball bearings. 
+First, print the [servo holder](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) for _coxa_ and _femur_, as well as the parts for two braces ([top](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [bottom](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) and the [foot](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_tibia + tarsus_). This requires two servos and the screws that come with the servos, plus some M2 machine screws including nuts and two ball bearings. 
 
 The exact designations of all parts are listed [below](https://github.com/teuler/hexbotling/wiki/Beine#material) and shown here:
 
@@ -34,11 +34,11 @@ For both servos, the servo horn must be positioned reasonably centrally, as show
 
 ## Testing
 
-Um das Bein rasch zu testen, wurde es an einen [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) angeschlossen. Auf diesem lief die aktuelle [Pimoroni-Version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) der [MicroPython](https://micropython.org/)-Firmware (zu diesem Zeitpunkt v1.18). 
+To quickly test the leg, it was connected to a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/). This was running the latest [Pimoroni version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) of the [MicroPython](https://micropython.org/) firmware (currently v1.18). 
 
-Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/calibrate_servos.py) erleichtern das Einstellen der Servos; auf welche Bereiche und Mittelpunkte die Servos eingestellt werden sollen, hängt von der Aufhängung der Beine am noch zu entwerfenden Rumpf ab und wird in einem späteren Teil beschrieben. Hier wurden die Servos zunächst so kalibriert, dass der _Femur_ gerade vom _Coxa_ weg zeigt und _Tibia/Tarsus_ rechtwinklig nach unten gerichtet ist.
+The script [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/calibrate_servos.py) facilitate the setting of the servos; to which angles and center points the servos will eventually be set depends on how the legs will be mounted on the robot's body, which is yet to be designed, and will be described in a later part. For testing, the servos were initially calibrated so that the _femur_ points straight away from the _coxa_ and _tibia/tarsus_ is pointed down at a right angle.
 
-Das Skript [`leg_test1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/leg_test1.py) bewegt das Bein testweise.
+The script [`leg_test1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/leg_test1.py) moves the leg testwise.
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
 
