@@ -1,1 +1,3 @@
 ...
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png" alt="Drawing" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png)
