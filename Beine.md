@@ -13,9 +13,11 @@ Zuerst habe ich ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/
 <br>
 
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_2.png" alt="Drawing" align="right" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_2.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_2.png" alt="Drawing"  width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_2.png)
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_3.png" alt="Drawing" align="right" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_3.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_3.png" alt="Drawing"  width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_3.png)
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_4.png" alt="Drawing"  width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_4.png)
 
 ## Zusammenbau
 
