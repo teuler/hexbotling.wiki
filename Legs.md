@@ -1,4 +1,4 @@
-Here is the [Video](https://youtu.be/HZH1UBr0M4s) about this section.
+Here is the [video](https://youtu.be/HZH1UBr0M4s) about this section.
 
 * [Design](https://github.com/teuler/hexbotling/wiki/Legs#design)
 * [Assemby](https://github.com/teuler/hexbotling/wiki/Legs#assembly)
