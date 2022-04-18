@@ -8,15 +8,17 @@ Here is the [Video](https://youtu.be/HZH1UBr0M4s) about this section.
 
 ## Design
 
-Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) erstellt. Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen", die Servos aufnehmen. D.h. wenn man die Servomaße anpasst, ändern sich diese 3D-Teile automatisch.
+First, a model of a micro-servo was created using [OpenSCAD](http://openscad.org/). This will be used later to "hollow out" the 3D parts that hold servos. I.e. if you adjust the servo dimensions, these 3D parts will change automatically.
 
-Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos des Beins. _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
+The names of the leg elements are roughly based on the [insect leg](https://de.wikipedia.org/wiki/Insektenbein); however, due to the lack of degrees of freedom in this robot leg, the comparison is lame. _Coxa_ (the base of the leg or "hip") and _Femur_ ("thigh") consist of the same parts, only rotated 90° around the leg axis; these parts contain the two servos of the leg. _Tibia_ ("splint leg") and _Tarsus_ ("foot") are combined into one element. 
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png)
 
-Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager stabilisiert wird (ein Pin mit Kugellager). Zwei Maschinenschrauben halten die Klammer zusammen.
+The elements of one leg are connected with one clamp each, which is mounted on the servo horn and stabilized by a counter bearing on the other side (a pin with ball bearing). Two machine screws hold the clamp together.
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png)
+
+Translated with www.DeepL.com/Translator (free version)
 
 ## Assembly
 
