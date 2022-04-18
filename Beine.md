@@ -1,3 +1,5 @@
+Ein Video zu diesem Abschnitt findet man unter [hier](https://youtu.be/UOyiXqaMwhQ).
+
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png" alt="Drawing" align="right" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png)
 
 Zuerst habe ich ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/). Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen"; d.h. wenn man die Servomaße anpasst, ändern sich die 3D-Teile, die Servos aufnehmen, automatisch.
@@ -9,3 +11,9 @@ Zuerst habe ich ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/
 * Die Prototypen der Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
 
 ## Material
+
+Bezeichnung | | Teil | mögliche Bezugsquelle
+:---|:---|:---|:---
+| | | 
+J1 | 1x | 2x1 pin male header |
+
