@@ -7,11 +7,12 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 
 ## Design
 
-Zuerst habe ich ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/). Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen"; d.h. wenn man die Servomaße anpasst, ändern sich die 3D-Teile, die Servos aufnehmen, automatisch.
+Zuerst wurde ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/). Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen"; d.h. wenn man die Servomaße anpasst, ändern sich die 3D-Teile, die Servos aufnehmen, automatisch.
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png)
 
 
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_4.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_4.png)
 
 ## Zusammenbau
 
