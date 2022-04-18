@@ -10,6 +10,12 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png" alt="Drawing" align="right" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png)
 
 Zuerst habe ich ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/). Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen"; d.h. wenn man die Servomaße anpasst, ändern sich die 3D-Teile, die Servos aufnehmen, automatisch.
+<br>
+
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_2.png" alt="Drawing" align="right" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_2.png)
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_3.png" alt="Drawing" align="right" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_3.png)
 
 ## Zusammenbau
 
