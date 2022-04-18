@@ -44,18 +44,18 @@ The script [`leg_test1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 
 ## Tools
 
-* [OpenSCAD](http://openscad.org/) für die Konstruktion der 3D-Objekte mittels Skriptsprache.
-* [Thonny](https://thonny.org/) als Entwicklungsumgebung für [MicroPython](https://micropython.org/)
-* Die Prototypen der Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
+* [OpenSCAD](http://openscad.org/) for the construction of the 3D objects using scripting language.
+* [Thonny](https://thonny.org/) as a development environment for [MicroPython](https://micropython.org/).
+* The prototypes of the parts were printed on a [DigiLab 3D45 3D printer](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) from DREMEL. The filament I used was ECO-ABS (basically a type of PLA).
 
 ## Material
 
-Name | | Part | possible Distributor
+Name | | Part | Possible distributor
 :---|:---|:---|:---
 | | | 
 Servo | 12x | HS-40 Micro-Servo | z.B. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)
-Kugellager | 12x | MR63ZZ Miniatur-Kugellager, 3 x 6 x 2.5 mm | z.B. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
-Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 16 mm lang |
-Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 12 mm lang |
-Plastikteile |  | 1 kompletter Satz für 6 Beine, siehe Bild oben |
+ball bearing | 12x | MR63ZZ miniature ball bearing, 3 x 6 x 2.5 mm | e.g. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+Screws | 12x | M2 machine screws with nuts, 16 mm long |
+Screws | 12x | M2 machine screws with nuts, 12 mm long |
+Plastic parts | | 1 complete set for 6 legs, see picture above |
 
