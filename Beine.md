@@ -19,6 +19,16 @@ Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Ser
 
 ## Zusammenbau
 
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
+
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
+
+## Test
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
+
 ## Werkzeuge
 
 * Für den CAD-Entwurf wurde [OpenSCAD](http://openscad.org/) verwendet, mit dem sich 3D-Objekte mittels einer Skripsprache erstellen lassen.
