@@ -7,7 +7,7 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 
 ## Design
 
-Zuerst wurde ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/) erstellt. Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen", die Servos aufnehmen. D.h. wenn man die Servomaße anpasst, ändern sich diese 3D-Teile automatisch.
+Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) erstellt. Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen", die Servos aufnehmen. D.h. wenn man die Servomaße anpasst, ändern sich diese 3D-Teile automatisch.
 
 Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos des Beins. _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
 
@@ -29,17 +29,21 @@ Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Min
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
 
-Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt irgendwann später per Software.
+Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
 
 ## Test
 
 Um das Bein rasch zu testen, wurde es an einen [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) angeschlossen. Auf diesem lief die aktuelle Pimoroni-Version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) der [MicroPython](https://micropython.org/)-Firmware (zu diesem Zeitpunkt v1.18). 
 
+Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/calibrate_servos.py) erleichtern das Einstellen der Servos; auf welche Bereiche und Mittelpunkte die Servos eingestellt werden sollen, hängt von der Aufhängung der Beine am noch zu entwerfenden Rumpf ab und wird in einem späteren Teil beschrieben. Hier wurden die Servos zunächst so kalibriert, dass der _Femur_ gerade vom _Coxa_ weg zeigt; _Tibia_ plus _Tarsus_ rechtwinklig nach unten zeigen.
+
+Das Skript [`leg_test1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/leg_test1.py) bewegt das Bein testweise.
+
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
 
 ## Werkzeuge
 
-* Für den CAD-Entwurf wurde [OpenSCAD](http://openscad.org/) verwendet, mit dem sich 3D-Objekte mittels einer Skripsprache erstellen lassen.
+* Für den CAD-Entwurf wurde [OpenSCAD](http://openscad.org/) verwendet, mit dem sich 3D-Objekte mittels einer Skriptsprache erstellen lassen.
 * Die Prototypen der Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
 
 ## Material
