@@ -11,8 +11,11 @@ Zuerst wurde ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/). 
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png)
 
+Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos (pro Bein). _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_4.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_4.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_4.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png)
+
+Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert wird und auf der gegenüber liegenden Seite von einem Gegenlager stabilisiert wird (ein Pin mit Kugellager). Zwei Maschinenschrauben halten die Klammer zusammen.
 
 ## Zusammenbau
 
