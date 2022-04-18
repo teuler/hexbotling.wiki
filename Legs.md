@@ -19,19 +19,18 @@ The elements of one leg are connected with one clamp each, which is mounted on t
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png)
 
 ## Assembly
+
 First, print the [servo holder](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) for _coxa_ and _femur_, as well as the parts for two braces ([top](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [bottom](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) and the [foot](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_tibia + tarsus_). This requires two servos and the screws that come with the servo, plus some M2 machine screws including nuts and two ball bearings. 
 
-Translated with www.DeepL.com/Translator (free version)
-
-Die genauen Bezeichnungen aller Teile sind [unten](https://github.com/teuler/hexbotling/wiki/Beine#material) aufgelistet und hier gezeigt:
+The exact designations of all parts are listed [below](https://github.com/teuler/hexbotling/wiki/Beine#material) and shown here:
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
 
-Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt; das fertige Bein sieht so aus:
+The assembly of a leg is shown in the [video](https://youtu.be/HZH1UBr0M4s) starting at minute 1:30; the finished leg looks like this:
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
 
-Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
+For both servos, the servo horn must be positioned reasonably centrally, as shown in the video. The calibration follows later via software during testing.
 
 ## Testing
 
