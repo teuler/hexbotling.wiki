@@ -13,7 +13,7 @@ Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https:/
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png)
 
-Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert wird und auf der anderen Seite von einem Gegenlager stabilisiert wird (ein Pin mit Kugellager). Zwei Maschinenschrauben halten die Klammer zusammen.
+Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager stabilisiert wird (ein Pin mit Kugellager). Zwei Maschinenschrauben halten die Klammer zusammen.
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png)
 
@@ -29,7 +29,11 @@ Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Min
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
 
+Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt irgendwann später per Software.
+
 ## Test
+
+Um das Bein rasch zu testen, wurde es an einen [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) angeschlossen. Auf diesem lief die aktuelle Pimoroni-Version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) der [MicroPython](https://micropython.org/)-Firmware (zu diesem Zeitpunkt v1.18). 
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
 
