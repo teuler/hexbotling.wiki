@@ -43,7 +43,8 @@ Das Skript [`leg_test1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 
 ## Werkzeuge
 
-* Für den CAD-Entwurf wurde [OpenSCAD](http://openscad.org/) verwendet, mit dem sich 3D-Objekte mittels einer Skriptsprache erstellen lassen.
+* [OpenSCAD](http://openscad.org/) für die Konstruktion der 3D-Objekte mittels Skriptsprache.
+* [Thonny](https://thonny.org/) als Entwicklungsumgebung für [MicroPython](https://micropython.org/)
 * Die Prototypen der Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
 
 ## Material
