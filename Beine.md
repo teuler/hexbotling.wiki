@@ -1,4 +1,4 @@
-Ein Video zu diesem Abschnitt findet man unter [hier](https://youtu.be/UOyiXqaMwhQ).
+Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 
 * [Design](https://github.com/teuler/hexbotling/wiki/Beine#design)
 * [Zusammenbau](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)
