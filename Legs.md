@@ -18,11 +18,10 @@ The elements of one leg are connected with one clamp each, which is mounted on t
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png)
 
-Translated with www.DeepL.com/Translator (free version)
-
 ## Assembly
+First, print the [servo holder](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) for _coxa_ and _femur_, as well as the parts for two braces ([top](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [bottom](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) and the [foot](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_tibia + tarsus_). This requires two servos and the screws that come with the servo, plus some M2 machine screws including nuts and two ball bearings. 
 
-Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_Tibia + Tarsus_). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2 Maschinenschrauben inkl. Muttern und zwei Kugellager. 
+Translated with www.DeepL.com/Translator (free version)
 
 Die genauen Bezeichnungen aller Teile sind [unten](https://github.com/teuler/hexbotling/wiki/Beine#material) aufgelistet und hier gezeigt:
 
