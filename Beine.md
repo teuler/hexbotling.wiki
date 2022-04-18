@@ -1,9 +1,17 @@
 Ein Video zu diesem Abschnitt findet man unter [hier](https://youtu.be/UOyiXqaMwhQ).
 
+* [Design](https://github.com/teuler/hexbotling/wiki/Beine#design)
+* [Zusammenbau](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)
+* [Werkzeuge](https://github.com/teuler/hexbotling/wiki/Beine#werkzeuge)
+* [Material](https://github.com/teuler/hexbotling/wiki/Beine#material)
+
+## Design
+
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png" alt="Drawing" align="right" width="420"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_1.png)
 
 Zuerst habe ich ein Model eines Micro-Servos mit [OpenSCAD](http://openscad.org/). Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen"; d.h. wenn man die Servomaße anpasst, ändern sich die 3D-Teile, die Servos aufnehmen, automatisch.
 
+## Zusammenbau
 
 ## Werkzeuge
 
