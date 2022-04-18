@@ -52,5 +52,5 @@ Das Skript [`leg_test1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 Bezeichnung | | Teil | mögliche Bezugsquelle
 :---|:---|:---|:---
 | | | 
-J1 | 1x | 2x1 pin male header |
+Servo | 12x | HS-40 Micro-Servo | z.B. Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)
 
