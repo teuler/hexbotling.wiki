@@ -22,7 +22,7 @@ Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Ser
 Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_Tibia + Tarsus_). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2 Maschinenschrauben inkl. Muttern und zwei Kugellager. 
 
 > [<img align="left" src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png)
-**HINWEIS: _Der Halter für den _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal._**  
+**HINWEIS: _Der Halter für den _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal. Die Montage ist aber ansonsten sehr ähnlich, nur dass halt der _Coxa_-Servo direkt im Rahmen moniert wird._**  
 
 
 Die genauen Bezeichnungen aller Teile sind [unten](https://github.com/teuler/hexbotling/wiki/Beine#material) aufgelistet und hier gezeigt:
