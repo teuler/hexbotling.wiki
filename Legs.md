@@ -22,6 +22,9 @@ The elements of one leg are connected with one clamp each, which is mounted on t
 
 First, print the [servo holder](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) for _coxa_ and _femur_, as well as the parts for two braces ([top](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [bottom](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) and the [foot](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_tibia + tarsus_). This requires two servos and the screws that come with the servos, plus some M2 machine screws including nuts and two ball bearings. 
 
+> [<img align="left" src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" alt="Drawing" width="40"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png)
+**HINWEIS: _Der Halter für den _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal. Die Montage ist aber ansonsten sehr ähnlich, nur dass der _Coxa_-Servo im Rahmen des Roboterkörpers moniert wird._**  
+
 The exact designations of all parts are listed [below](https://github.com/teuler/hexbotling/wiki/Beine#material) and shown here:
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
