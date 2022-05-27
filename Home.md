@@ -18,6 +18,7 @@ Siehe [ReadMe](https://github.com/teuler/hexbotling/blob/main/README.md).
 ├───boards                         PCB ...
 ├───code                           
 |    └───micropython               MicroPython code
+|        └───tests
 ├───pictures                       Bilder für WiKi
 └───printed_parts                  Druckbare Teile (.stl, .scad)
      └───OpenSCAD_files 
