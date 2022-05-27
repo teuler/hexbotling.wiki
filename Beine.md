@@ -39,9 +39,9 @@ Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden,
 
 Um das Bein rasch zu testen, wurde es an einen [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) angeschlossen. Auf diesem lief die aktuelle [Pimoroni-Version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) der [MicroPython](https://micropython.org/)-Firmware (zu diesem Zeitpunkt v1.18). 
 
-Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/calibrate_servos.py) erleichtern das Einstellen der Servos; auf welche Winkelbereiche und Mittelpunkte die Servos letztlich eingestellt werden hängt von der Aufhängung der Beine am noch zu entwerfenden Rumpf ab und wird in einem späteren Teil beschrieben. Für den ersten Test wurden die Servos zunächst so kalibriert, dass der _Femur_ gerade vom _Coxa_ weg zeigt und _Tibia/Tarsus_ rechtwinklig nach unten gerichtet ist.
+Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/calibrate_servos.py) erleichtern das Einstellen der Servos; auf welche Winkelbereiche und Mittelpunkte die Servos letztlich eingestellt werden hängt von der Aufhängung der Beine am noch zu entwerfenden Rumpf ab und wird in einem späteren Teil beschrieben. Für den ersten Test wurden die Servos zunächst so kalibriert, dass der _Femur_ gerade vom _Coxa_ weg zeigt und _Tibia/Tarsus_ rechtwinklig nach unten gerichtet ist.
 
-Das Skript [`leg_test1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/leg_test1.py) bewegt das Bein testweise.
+Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/test_leg1.py) bewegt das Bein testweise.
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
 
