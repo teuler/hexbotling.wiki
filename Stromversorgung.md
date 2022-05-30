@@ -5,7 +5,7 @@
 
 Yada
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png" alt="Drawing" width="500"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png)
 
 ## Material
 
