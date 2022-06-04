@@ -48,7 +48,7 @@ The script [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 ## Tools
 
 * [OpenSCAD](http://openscad.org/) for the construction of the 3D objects using scripting language.
-* [Thonny](https://thonny.org/) as a development environment for [MicroPython](https://micropython.org/).
+* [Thonny](https://thonny.org/) or [Atom](https://github.com/atom/atom) with the [`pymakr`-Plugin](https://docs.pycom.io/pybytes/pymakr-online/) as a development environment for [MicroPython](https://micropython.org/).
 * The prototypes of the parts were printed on a [DigiLab 3D45 3D printer](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) from DREMEL. The filament I used was ECO-ABS (basically a type of PLA).
 
 ## Material
