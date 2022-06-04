@@ -59,7 +59,7 @@ Servo | 12x | HS-40 Micro-Servo | z.B. [Voelkner](https://www.voelkner.de/produc
 Kugellager | 12x | MR63ZZ Miniatur-Kugellager, 3 x 6 x 2.5 mm | z.B. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 16 mm lang |
 Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 12 mm lang |
-Plastikteile |  | 1 kompletter Satz für 6 Beine, siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau) |
+Plastikteile |  | 1 kompletter Satz für 6 Beine (siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)) |
 
 ---
 Zur [Entwicklung des Körpers](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper) ...
