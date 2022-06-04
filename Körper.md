@@ -21,11 +21,8 @@ Vorne oben auf dem Rahmen ist Platz für einen zweiten Akku, um die Boards unabh
 Bezeichnung | | Teil | mögliche Bezugsquelle
 :---|:---|:---|:---
 | | | 
-Servo | 12x | HS-40 Micro-Servo | z.B. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)
-Kugellager | 12x | MR63ZZ Miniatur-Kugellager, 3 x 6 x 2.5 mm | z.B. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
-Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 16 mm lang |
-Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 12 mm lang |
-Plastikteile |  | 1 kompletter Satz für 6 Beine, siehe Bild oben |
+Plastikteil |  | 1 [Rahmen](https://github.com/teuler/hexbotling/blob/main/printed_parts/body_frame_v1.stl) |
 
-
+---
+Zur [Stromversorgung](https://github.com/teuler/hexbotling/wiki/Stromversorgung) ...
 
