@@ -61,3 +61,5 @@ Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 16 mm lang |
 Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 12 mm lang |
 Plastikteile |  | 1 kompletter Satz für 6 Beine, siehe Bild oben |
 
+---
+Zur [Entwicklung des Körpers](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper) ...
