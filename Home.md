@@ -1,6 +1,6 @@
 ## Hexbotling
 
-"Hexbotling" ist ein Roboterprojekt in Arbeit. Das Ziel ist ein relativ kleiner und einfacher, 3D-gedruckter Laufroboter mit 6 Beinen und je 2 Freiheitsgraden (2DOF). Anstatt ein fertiges Projekt zu dokumentieren, plane ich hier ich die Entwicklung zeigen.
+"Hexbotling" ist ein Roboterprojekt in Arbeit. Das Ziel ist ein relativ kleiner und einfacher, 3D-gedruckter Laufroboter mit 6 Beinen und je 2 Freiheitsgraden (2DOF). Anstatt gleich ein fertiges Projekt zu dokumentieren, zeige ich hier die Entwicklung. Dies bedeutet auch, dass sich frühere Designentscheidungen später ändern können; wo dies der Fall ist (bzw. war), gebe ich einen entsprechenden Hinweis.
 
 ## Inhaltsverzeichnis
 
