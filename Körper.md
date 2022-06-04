@@ -21,6 +21,7 @@ Vorne oben auf dem Rahmen ist Platz für einen zweiten Akku, um die Boards unabh
 Bezeichnung | | Teil | mögliche Bezugsquelle
 :---|:---|:---|:---
 | | | 
+Batteriehalter | 2x | ... |
 Plastikteil | 1x  | [Rahmen](https://github.com/teuler/hexbotling/blob/main/printed_parts/body_frame_v1.stl) |
 
 ---
