@@ -2,7 +2,7 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 
 * [Design](https://github.com/teuler/hexbotling/wiki/Beine#design)
 * [Zusammenbau](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)
-* [Test](https://github.com/teuler/hexbotling/wiki/Beine#test)
+* [Test](https://github.com/teuler/hexbotling/wiki/Beine#erster-bewegungstest)
 
 ## Design
 
@@ -24,7 +24,7 @@ Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob
 **HINWEIS: _Der Halter für den _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal. Die Montage ist aber ansonsten sehr ähnlich, nur dass der _Coxa_-Servo im Rahmen des Roboterkörpers moniert wird._**  
 
 
-Die genauen Bezeichnungen aller Teile sind [unten](https://github.com/teuler/hexbotling/wiki/Beine#material) aufgelistet und hier gezeigt:
+Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) aufgelistet und unten gezeigt:
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
 
