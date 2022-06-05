@@ -13,8 +13,8 @@ Bezeichnung | | Teil | mögliche Bezugsquelle
 :---|:---|:---|:---
 | | | 
 | | | __Elektronik und Elektromechanik__
-Servo | 12x | HS-40 Micro-Servo | z.B. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)
-Controller | 1x | [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571), ein rp2040-Chip-basierter 18-Kanal-Servokontroller, auf dem MicroPython läuft | [Pimoroni](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)<br>24 € 
+Servo | 12x | HS-40 Micro-Servo | z.B. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)<br> ca. 12 € pro Stück
+Controller | 1x | [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571), ein rp2040-Chip-basierter 18-Kanal-Servokontroller, auf dem MicroPython läuft | [Pimoroni](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)<br>ca. 24 € 
 Batteriehalter | 2x | ... |
 | | | 
 | | | __Mechanische Teile__ 
