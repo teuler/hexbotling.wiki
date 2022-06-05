@@ -19,7 +19,7 @@ Batteriehalter | 2x | BH-18650-PC Halter für 18650-Lithium-Ionen-Zellen<br>_Wic
 Akkus | 2x | 18650 Lithium-Ionen-Zelle mit Schutzschaltung | z.B. [Ansmann](https://www.reichelt.de/industriezelle-li-ion-18650-3-6-v-3500-mah-button-top-ans-1307-0001-p257714.html)<br>ca. 16 € pro Stück | 32 €
 | | | |
 | | | __Mechanische Teile__ |
-Kugellager | 12x | MR63ZZ Miniatur-Kugellager, 3 x 6 x 2.5 mm | z.B. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) | 20 €<br> (für 20 Stück)
+Kugellager | 12x | MR63ZZ Miniatur-Kugellager, 3 x 6 x 2.5 mm | z.B. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<br>ca. 8 € für 10 Stück | 16 €
 Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 16 mm lang | |
 Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 12 mm lang | |
 Plastikteile | 6x | die Teile für ein Beine (siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)) | |
