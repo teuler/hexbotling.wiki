@@ -16,14 +16,6 @@ Vorne oben auf dem Rahmen ist Platz für einen zweiten Akku, um die Boards unabh
 * [Thonny](https://thonny.org/) oder [Atom](https://github.com/atom/atom) mit dem [`pymakr`-Plugin](https://docs.pycom.io/pybytes/pymakr-online/) als Entwicklungsumgebung für [MicroPython](https://micropython.org/)
 * Die Prototypen der Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
 
-## Material
-
-Bezeichnung | | Teil | mögliche Bezugsquelle
-:---|:---|:---|:---
-| | | 
-Batteriehalter | 2x | ... |
-Plastikteil | 1x  | [Rahmen](https://github.com/teuler/hexbotling/blob/main/printed_parts/body_frame_v1.stl) |
-
 ---
 Zur [Stromversorgung](https://github.com/teuler/hexbotling/wiki/Stromversorgung) ...
 
