@@ -15,7 +15,7 @@ Bezeichnung | | Teil | mögliche Bezugsquelle
 | | | __Elektronik und Elektromechanik__
 Servo | 12x | HS-40 Micro-Servo | z.B. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)<br> ca. 12 € pro Stück
 Controller | 1x | [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571), ein rp2040-Chip-basierter 18-Kanal-Servokontroller, auf dem MicroPython läuft | [Pimoroni](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)<br>ca. 24 € 
-Batteriehalter | 2x | ... |
+Batteriehalter | 2x | BH-18650-PC Halter für 18650-Lithium-Ionen-Zellen<br>__Wichtig: Müssen lang genug für 18650-Zellen mit Schutzschaltung sein!__ | z.B. [Reichelt](https://www.reichelt.de/batteriehalter-fuer-1-18650-halter-mpd6-p213340.html)
 | | | 
 | | | __Mechanische Teile__ 
 Kugellager | 12x | MR63ZZ Miniatur-Kugellager, 3 x 6 x 2.5 mm | z.B. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
