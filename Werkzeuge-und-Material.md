@@ -24,6 +24,8 @@ Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 16 mm lang | |
 Schrauben | 12x | M2 Maschinenschrauben mit Muttern, 12 mm lang | |
 Plastikteile | 6x | die Teile für ein Beine (siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)) | |
 Plastikteil | 1x | den [Körper-Rahmen](https://github.com/teuler/hexbotling/blob/main/printed_parts/body_frame_v1.stl) | |
-
+| | | |
+| | | __Material__ |
+Filament | 1x | 750g PLA-Filament | | ca. 30 €
 ---
 Zur [Entwicklung der Beine](https://github.com/teuler/hexbotling/wiki/Beine) ...
