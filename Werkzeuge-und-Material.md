@@ -12,7 +12,7 @@
 Bezeichnung | | Teil | mögliche Bezugsquelle
 :---|:---|:---|:---
 | | | 
-| | Elektronik |
+| | | __Elektronik__
 Servo | 12x | HS-40 Micro-Servo | z.B. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)
 Batteriehalter | 2x | ... |
 | | | 
