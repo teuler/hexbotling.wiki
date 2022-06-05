@@ -26,6 +26,6 @@ Plastikteile | 6x | die Teile für ein Beine (siehe [hier](https://github.com/te
 Plastikteil | 1x | den [Körper-Rahmen](https://github.com/teuler/hexbotling/blob/main/printed_parts/body_frame_v1.stl) | |
 | | | |
 | | | __Material__ |
-Filament | 1x | 750g PLA-Filament | | ca. 30 €
+Filament | 1x | 750g PLA-Filament | | 30 €
 ---
 Zur [Entwicklung der Beine](https://github.com/teuler/hexbotling/wiki/Beine) ...
