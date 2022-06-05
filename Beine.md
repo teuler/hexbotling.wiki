@@ -34,7 +34,7 @@ Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Min
 
 Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
 
-## Test
+## Erster Bewegungstest
 
 Um das Bein rasch zu testen, wurde es an einen [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) angeschlossen. Auf diesem lief die aktuelle [Pimoroni-Version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) der [MicroPython](https://micropython.org/)-Firmware (zu diesem Zeitpunkt v1.18). 
 
