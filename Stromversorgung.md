@@ -6,6 +6,6 @@
 
 Besonders beim Anlaufen ziehen die 12 Servos ordentlich Strom. Zunächst habe ich es naiv mit einem einzelnen 18650-Lithium-Ionen-Akku probiert, dessen Schutzschaltung jedoch beim Starten der Servos sofort einsprang (gut zu wissen, dass die Schaltung funktioniert). Daher habe ich einen zweiten Akku parallel geschaltet (siehe Zeichnung rechts); hiermit laufen die Servos nun zuverlässig.
 
-Zwischen den Akkus und dem Servo-Stromanschluss des servo2040-Boards, ist ein 5V step-up Spannungswandler geschaltet, der bis zu 8 A liefern kann. 
+Zwischen den Akkus und dem Servo-Stromanschluss des servo2040-Boards, ist ein 5V step-up Spannungswandler geschaltet, der bis zu 8 A liefern kann. Ein Kippschalter, der in den Rahmen des Roboters eingelassen ist, trennt die Akkus vom Spannungswandler.
 
 Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material#material) aufgelistet.
