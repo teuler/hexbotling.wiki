@@ -3,14 +3,10 @@
 
 ## Servos
 
-[U3V70F5](https://www.pololu.com/product/2891) 5V step-up Spannungswandler (8 A) für Servos
-
-18650-Lithium-Ionen-Zellen
-
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png)
 
-Yada
+Besonders beim Anlaufen ziehen die 12 Servos ordentlich Strom. Zunächst habe ich es naiv mit einem einzelnen 18650-Lithium-Ionen-Akku probiert, dessen Schutzschaltung jedoch beim Starten der Servos sofort einsprang (gut zu wissen, dass die Schaltung funktioniert). Daher habe ich einen zweiten Akku parallel geschaltet (siehe Zeichnung rechts); hiermit laufen die Servos nun zuverlässig.
 
-## Material
+Zwischen den Akkus und dem Servo-Stromanschluss des servo2040-Boards, ist ein 5V step-up Spannungswandler geschaltet, der bis zu 8 A liefern kann. 
 
-Yada
+Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material#material) aufgelistet.
