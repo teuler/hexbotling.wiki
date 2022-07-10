@@ -1,5 +1,4 @@
 * [Stromversorgung der Servos](https://github.com/teuler/hexbotling/wiki/Stromversorgung#Servos)
-* [Material](https://github.com/teuler/hexbotling/wiki/Stromversorgung#material)
 
 ## Servos
 
