@@ -13,10 +13,9 @@ Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https:/
 
 Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager - einem Pin mit Kugellager - stabilisiert wird (__Abb. 1b__). Zwei Maschinenschrauben halten die Klammer zusammen.
 
-Abb. 1 - Entwurf eines Beins in OpenSCAD   | |
-:--|:--|  
-(a) Teile | (b) Komplettes Bein |
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png) |[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png) | 
+Abb. 1 - Entwurf eines Beins in OpenSCAD   |
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png) |
 
 > [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Das Fußteil wurde nach den ersten Tests umgestaltet (siehe [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)).
 
