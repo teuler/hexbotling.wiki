@@ -14,15 +14,15 @@ Name | | Part | Possible distributor | Costs
 :---|:---|:---|:---|:---
 | | | |
 | | | __Electronics and electromechanics__ |
-Servo | 12x | HS-40 Micro-Servo | e.g. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)<br> ~ 12 € per piece | 144 €
-Controller | 1x | [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571), rp2040 chip-based 18-channel servo controller with MicroPython support | [Pimoroni](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)<br>approx. 24 € | 24 €
-Battery case | 2x | BH-18650-PC case for 18650 lithium-ionen cells<br>_Important: Cases need to be long enough for cells with protection circuit!_ | e.g. [Reichelt](https://www.reichelt.de/batteriehalter-fuer-1-18650-halter-mpd6-p213340.html)<br>approx. 5 € per piece | 10 €
-Rechargeable batteries | 2x | 18650 lithium-ionen cell with protection circuit | e.g. [Ansmann](https://www.reichelt.de/industriezelle-li-ion-18650-3-6-v-3500-mah-button-top-ans-1307-0001-p257714.html)<br>approx. 16 € per piece | 32 €
+Servo | 12x | HS-40 Micro-Servo | e.g. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)<br> ~12 € per piece | 144 €
+Controller | 1x | [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571), rp2040 chip-based 18-channel servo controller with MicroPython support | [Pimoroni](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)<br>~24 € | 24 €
+Battery case | 2x | BH-18650-PC case for 18650 lithium-ionen cells<br>_Important: Cases need to be long enough for cells with protection circuit!_ | e.g. [Reichelt](https://www.reichelt.de/batteriehalter-fuer-1-18650-halter-mpd6-p213340.html)<br>~5 € per piece | 10 €
+Rechargeable batteries | 2x | 18650 lithium-ionen cell with protection circuit | e.g. [Ansmann](https://www.reichelt.de/industriezelle-li-ion-18650-3-6-v-3500-mah-button-top-ans-1307-0001-p257714.html)<br>~16 € per piece | 32 €
 Switch | 1x | KCD11 toggle switch | e.g. ebay<br>approx. 1 € | 1 €
-Voltage converter | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-up voltage converter (8 A) for servos | e.g. [Exp-Tech](https://www.exp-tech.de/module/spannungsregler/9383/5v-step-up-voltage-regulator-u3v70f5)<br>approx. 18 € | 18 €
+Voltage converter | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-up voltage converter (8 A) for servos | e.g. [Exp-Tech](https://www.exp-tech.de/module/spannungsregler/9383/5v-step-up-voltage-regulator-u3v70f5)<br>~18 € | 18 €
 | | | |
 | | | __Mechanical parts__ |
-Ball bearing| 12x | MR63ZZ miniature ball bearing, 3 x 6 x 2.5 mm | e.g. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<br>approx. 8 € for 10 pieces | 16 €
+Ball bearing| 12x | MR63ZZ miniature ball bearing, 3 x 6 x 2.5 mm | e.g. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<br>~8 € for 10 pieces | 16 €
 Screws| 12x | M2 machine screws with nuts, 16 mm long | |
 Screws| 12x | M2 machine screws with nuts, 12 mm long | |
 Plastic parts | 6x | Set of parts for legs (see [here](https://github.com/teuler/hexbotling/wiki/Legs#assembly)) | |
