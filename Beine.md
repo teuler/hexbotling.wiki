@@ -9,7 +9,7 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 
 Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) erstellt. Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen", die Servos aufnehmen. D.h. wenn man die Servomaße anpasst, ändern sich diese 3D-Teile automatisch.
 
-Abb. 1 - Design eines Beines |  |
+Abb. 1 - Aufbau eines Beins in OpenSCAD |  |
 :--|:--|  
 (a) Teile | (b) Komplettes Bein |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png) |[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png) | 
