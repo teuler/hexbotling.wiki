@@ -9,9 +9,9 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 
 Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) erstellt (__Abb. 1__). Dieses wird später benutzt, um die 3D-Teile "auszuhöhlen", die Servos aufnehmen. D.h. wenn man die Servomaße anpasst, ändern sich diese 3D-Teile automatisch.
 
-Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein) (__Abb. 1a__); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos des Beins. _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
+Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos des Beins. _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
 
-Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager - einem Pin mit Kugellager - stabilisiert wird (__Abb. 1b__). Zwei Maschinenschrauben halten die Klammer zusammen.
+Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager - einem Pin mit Kugellager - stabilisiert wird. Zwei Maschinenschrauben halten die Klammer zusammen.
 
 Abb. 1 - Entwurf eines Beins in OpenSCAD   |
 :--|
@@ -22,11 +22,11 @@ Abb. 1 - Entwurf eines Beins in OpenSCAD   |
 
 ## Zusammenbau
 
-Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2 Maschinenschrauben inkl. Muttern und zwei Kugellager (__Abb. 2a__). 
+Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2 Maschinenschrauben inkl. Muttern und zwei Kugellager (__Abb. 2__). 
 
 Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) aufgelistet.
 
-Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt (__Abb. 2b__). Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
+Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt. Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
 
 Abb. 2 - Zusammenbau   | 
 :--|
