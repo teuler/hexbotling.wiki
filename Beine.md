@@ -11,7 +11,7 @@ Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) 
 
 Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos des Beins. _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png)
 
 Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager stabilisiert wird (ein Pin mit Kugellager). Zwei Maschinenschrauben halten die Klammer zusammen.
 
@@ -27,11 +27,11 @@ Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob
 
 Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) aufgelistet und unten gezeigt:
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
 
 Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt; das fertige Bein sieht so aus:
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
 
 Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
 
@@ -43,14 +43,14 @@ Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/mai
 
 Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/test_leg1.py) bewegt das Bein testweise.
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
 
 ## Redesign
 
 ...
 
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png)
 
 
 ---
