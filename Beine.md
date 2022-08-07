@@ -3,7 +3,7 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 * [Design](https://github.com/teuler/hexbotling/wiki/Beine#design)
 * [Zusammenbau](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)
 * [Test](https://github.com/teuler/hexbotling/wiki/Beine#erster-bewegungstest)
-* [Überarbeitung der Beine](https://github.com/teuler/hexbotling/wiki/Beine#%C3%9Cberarbeitung)
+* [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)
 
 ## Design
 
@@ -45,7 +45,7 @@ Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
 
-## Überarbeitung
+## Redesign
 
 ...
 
