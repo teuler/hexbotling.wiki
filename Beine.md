@@ -15,7 +15,7 @@ Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Ser
 
 Abb. 1 - Entwurf eines Beins in OpenSCAD   |
 :--|
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png) |
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png" align="centre" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png) |
 
 > [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Das Fußteil wurde nach den ersten Tests umgestaltet (siehe [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)).
 
