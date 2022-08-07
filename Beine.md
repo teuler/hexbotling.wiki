@@ -33,7 +33,7 @@ Abb. 2 - Zusammenbau   | |
 (a) Teile | (b) Fertiges Bein |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png) | [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png) |
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="center" alt="Drawing" width="24"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) <sup>__1__</sup> Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich._
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="right" alt="Drawing" width="24"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) <sup>__1__</sup> Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich._
 
 
 ## Erster Bewegungstest
