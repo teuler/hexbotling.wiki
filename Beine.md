@@ -51,7 +51,7 @@ Abb. 3 - Test |
 
 <br>
 
-## Redesign
+## Redesign  
 
 ...
 
