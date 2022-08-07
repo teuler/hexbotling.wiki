@@ -3,7 +3,7 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 * [Design](https://github.com/teuler/hexbotling/wiki/Beine#design)
 * [Zusammenbau](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)
 * [Test](https://github.com/teuler/hexbotling/wiki/Beine#erster-bewegungstest)
-* [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)
+* [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#redesign)
 
 ## Design
 
