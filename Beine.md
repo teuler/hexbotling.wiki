@@ -18,6 +18,7 @@ Abb. 1 - Entwurf eines Beins in OpenSCAD   | |
 (a) Teile | (b) Komplettes Bein |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png) |[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="centre" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png) | 
 
+> [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Das Fußteil wurde nach den ersten Tests umgestaltet (siehe [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)).
 
 
 ## Zusammenbau
