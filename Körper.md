@@ -14,7 +14,7 @@ Um den eher sperrigen Spannungswandler für die Servos zu montieren, habe ich ei
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png)  
 
-Die folgenden Bilder zeigen den Roboter mit dem ersten Design der Beine (links, gelbe "Füße") und nach der Überarbeitung (rechts, grüne "Füße"); in beiden Fällen ohne Platinen und Akkus. Zu den Gründen der Überarbeitung, siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#Redesign).
+Die folgenden Bilder zeigen den Roboter mit dem ersten Design der Beine (links, gelbe "Füße") und nach der Überarbeitung (rechts, grüne "Füße"); in beiden Fällen ohne Platinen und Akkus. Zu den Gründen der Überarbeitung, siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#redesign).
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png)  
 
