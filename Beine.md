@@ -53,7 +53,7 @@ Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 ...
 
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png)
 
 
 ---
