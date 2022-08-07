@@ -4,7 +4,7 @@
 
 Auf den folgenden Bildern ist der Rahmen dargestellt, der die Basis des Roboterkörpers bildet. Die _Coxa_-Elemente sind in den Rahmen integriert - anders als noch bei der Entwicklung der Beine vorgesehen. Mit den _Coxa_ am Rahmen wird der Roboter stabiler und eine Befestigung entfällt.
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png)  
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png" alt="Drawing" width="840"/>](https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png)  
 
 Die Servo-Batterien (siehe auch [Stromversorgung](https://github.com/teuler/hexbotling/wiki/Stromversorgung)) sind unten im Rahmen eingehängt. Hinten im Rahmen ist Loch für einen Schalter für die Servo-Stromversorgung vorgesehen; die beiden Löcher vorne sind für die Montage zukünftiger Erweiterungen, z.B. Sensoren. Hinten auf dem Rahmen befinden sich Pfosten, auf die ein [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)-Board von Pimoroni montiert wird. Es steuert u.a. die Servos. 
 
