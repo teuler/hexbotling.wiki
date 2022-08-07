@@ -32,7 +32,7 @@ Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexb
 Abb. 2 - Zusammenbau   | |
 :--|:--|  
 (a) Teile | (b) Fertiges Bein |
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png) | [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png) |
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png) | [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png) |
 
 Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt; das fertige Bein sieht so aus:
 
