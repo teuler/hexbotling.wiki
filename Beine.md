@@ -33,7 +33,7 @@ Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexb
 
 Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt (__Abb. 2b__). Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
 
-> [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="center" alt="Drawing" width="32"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich.
+> [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="30"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich.
 
 
 ## Erster Bewegungstest
