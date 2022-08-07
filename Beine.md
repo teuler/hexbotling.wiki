@@ -49,5 +49,9 @@ Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 
 ...
 
+
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png)
+
+
 ---
 Zur [Entwicklung des Körpers](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper) ...
