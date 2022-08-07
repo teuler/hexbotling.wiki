@@ -3,6 +3,7 @@ Hier ist das [Video](https://youtu.be/HZH1UBr0M4s) zu diesem Abschnitt.
 * [Design](https://github.com/teuler/hexbotling/wiki/Beine#design)
 * [Zusammenbau](https://github.com/teuler/hexbotling/wiki/Beine#zusammenbau)
 * [Test](https://github.com/teuler/hexbotling/wiki/Beine#erster-bewegungstest)
+* NEU: [Überarbeitung](https://github.com/teuler/hexbotling/wiki/Beine#erster-bewegungstest)
 
 ## Design
 
@@ -43,6 +44,10 @@ Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/mai
 Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/test_leg1.py) bewegt das Bein testweise.
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
+
+## Überarbeitung
+
+...
 
 ---
 Zur [Entwicklung des Körpers](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper) ...
