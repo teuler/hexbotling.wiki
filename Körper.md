@@ -14,13 +14,10 @@ Um den eher sperrigen Spannungswandler für die Servos zu montieren, habe ich ei
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png)  
 
-Mit dem ersten Design der Beine sieht der Roboter (mit Platinen und Akkus) so aus:
+Die folgenden Bilder zeigen den Roboter mit dem ersten Design der Beine (links) und nach der Überarbeitung (siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)); in beiden Fällen ohne Platinen und Akkus:
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete.png)  
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png)  
 
-Mit dem überarbeiteten Design der Beine (siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#Redesign); ohne Platinen und Akkus) nun so:
-
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete_alternative legs.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete_alternative legs.png)  
 
 ---
 Zur [Stromversorgung](https://github.com/teuler/hexbotling/wiki/Stromversorgung) ...
