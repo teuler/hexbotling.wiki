@@ -18,7 +18,7 @@ Servo | 12x | HS-40 Micro-Servo | e.g. [Voelkner](https://www.voelkner.de/produc
 Controller | 1x | [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571), rp2040 chip-based 18-channel servo controller with MicroPython support | [Pimoroni](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)<br>~24 € | 24 €
 Battery case | 2x | BH-18650-PC case for 18650 lithium-ionen cells<br>_Important: Cases need to be long enough for cells with protection circuit!_ | e.g. [Reichelt](https://www.reichelt.de/batteriehalter-fuer-1-18650-halter-mpd6-p213340.html)<br>~5 € per piece | 10 €
 Rechargeable batteries | 2x | 18650 lithium-ionen cell with protection circuit | e.g. [Ansmann](https://www.reichelt.de/industriezelle-li-ion-18650-3-6-v-3500-mah-button-top-ans-1307-0001-p257714.html)<br>~16 € per piece | 32 €
-Switch | 1x | KCD11 toggle switch | e.g. ebay<br>approx. 1 € | 1 €
+Switch | 1x | KCD11 toggle switch | e.g. ebay<br>~1 € | 1 €
 Voltage converter | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-up voltage converter (8 A) for servos | e.g. [Exp-Tech](https://www.exp-tech.de/module/spannungsregler/9383/5v-step-up-voltage-regulator-u3v70f5)<br>~18 € | 18 €
 | | | |
 | | | __Mechanical parts__ |
