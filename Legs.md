@@ -43,3 +43,5 @@ The script [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
 
+---
+Continue with Development of the body ...
