@@ -12,18 +12,15 @@ Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) 
 <table>
 <thead>
 <tr>
-<th>abc</th>
-<th>def</th>
+<th>f|oo</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>bar</td>
-<td></td>
+<td>b <code>|</code> az</td>
 </tr>
 <tr>
-<td>bar</td>
-<td>baz</td>
+<td>b <strong>|</strong> im</td>
 </tr>
 </tbody>
 </table>
