@@ -52,10 +52,9 @@ Abb. 3 - Test |
 
 ...
 
-Abb. 4 - Bein-Entwürfe im Vergleich   | |
-:--|:--|  
-(a) Erste Version | (b) Überarbeitete zweite Version |
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png) | [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png) |
+Abb. 4 - Bein-Entwürfe im Vergleich   |
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png) |
 
 ---
 Zur [Entwicklung des Körpers](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper) ...
