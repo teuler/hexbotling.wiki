@@ -25,14 +25,14 @@ Abb. 1 - Entwurf eines Beins in OpenSCAD   | |
 
 Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2 Maschinenschrauben inkl. Muttern und zwei Kugellager (__Abb. 2a__). 
 
+Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) aufgelistet.
+
+Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt (__Abb. 2b__). Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
+
 Abb. 2 - Zusammenbau   | |
 :--|:--|  
 (a) Teile | (b) Fertiges Bein |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png) | [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png) |
-
-Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) aufgelistet.
-
-Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt (__Abb. 2b__). Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
 
 > [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich.
 
@@ -54,9 +54,10 @@ Abb. 3 - Test |
 
 ...
 
-
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png)
-
+Abb. 4 - Bein-Entwürfe im Vergleich   | |
+:--|:--|  
+(a) Erste Version | (b) Überarbeitete zweite Version |
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png) | [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png" align="center" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5a.png) |
 
 ---
 Zur [Entwicklung des Körpers](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper) ...
