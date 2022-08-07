@@ -14,7 +14,7 @@ Name | | Part | Possible distributor | Costs
 :---|:---|:---|:---|:---
 | | | |
 | | | __Electronics and electromechanics__ |
-Servo | 12x | HS-40 Micro-Servo | e.g. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)<br> approx. 12 € per piece | 144 €
+Servo | 12x | HS-40 Micro-Servo | e.g. [Voelkner](https://www.voelkner.de/products/584589/Hitec-Micro-Servo-HS-40-Analog-Servo-Getriebe-Material-Kunststoff-Stecksystem-JR.html)<br> ~ 12 € per piece | 144 €
 Controller | 1x | [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571), rp2040 chip-based 18-channel servo controller with MicroPython support | [Pimoroni](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)<br>approx. 24 € | 24 €
 Battery case | 2x | BH-18650-PC case for 18650 lithium-ionen cells<br>_Important: Cases need to be long enough for cells with protection circuit!_ | e.g. [Reichelt](https://www.reichelt.de/batteriehalter-fuer-1-18650-halter-mpd6-p213340.html)<br>approx. 5 € per piece | 10 €
 Rechargeable batteries | 2x | 18650 lithium-ionen cell with protection circuit | e.g. [Ansmann](https://www.reichelt.de/industriezelle-li-ion-18650-3-6-v-3500-mah-button-top-ans-1307-0001-p257714.html)<br>approx. 16 € per piece | 32 €
