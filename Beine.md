@@ -11,7 +11,7 @@ Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) 
 
 Links | Rechts |
 :---|:---|  
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png) |[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png) | 
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png" align="centre" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design.png) |[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png" align="centre" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/scad_5.png) | 
 
 Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos des Beins. _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
 
