@@ -11,7 +11,7 @@ Zuerst wurde ein Modell eines Micro-Servos mit [OpenSCAD](http://openscad.org/) 
 
 Die Bezeichnung der Beinelemente orientieren sich grob am [Insektenbein](https://de.wikipedia.org/wiki/Insektenbein) (__Abb. 1a__); mangels Freiheitsgrade bei diesem Roboterbein hinkt der Vergleich allerdings. _Coxa_ (der Beinansatz bzw. "Hüfte") und _Femur_ ("Oberschenkel") bestehen aus denselben Teilen, nur um 90° um die Beinachse verdreht; diese Teile enthalten die beiden Servos des Beins. _Tibia_ ("Schienenbein") und _Tarsus_ ("Fuß") sind in einem Element zusammengefasst. 
 
-Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager stabilisiert wird (ein Pin mit Kugellager) (__Abb. 1b__). Zwei Maschinenschrauben halten die Klammer zusammen.
+Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Servohorn montiert und auf der anderen Seite von einem Gegenlager  -- ein Pin mit Kugellager -- stabilisiert wird (__Abb. 1b__). Zwei Maschinenschrauben halten die Klammer zusammen.
 
 Abb. 1 - Entwurf eines Beins in OpenSCAD   | |
 :--|:--|  
