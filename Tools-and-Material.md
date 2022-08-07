@@ -1,4 +1,4 @@
-* [Tools](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material#werkzeuge#werkzeuge)
+* [Tools](https://github.com/teuler/hexbotling/wiki/Tools-and-Material#tools)
 * [Material](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material#werkzeuge#material)
 
 
