@@ -46,7 +46,9 @@ Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/mai
 
 Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/test_leg1.py) bewegt das Bein testweise.
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" align="right" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
+Abb. 3 - Test | 
+:--|:--|  
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" align="right" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png) |
 
 ## Redesign
 
