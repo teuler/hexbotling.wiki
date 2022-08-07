@@ -48,7 +48,7 @@ Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/
 
 Abb. 3 - Test | 
 :--|:--|  
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" align="right" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png) |
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" align="right" alt="Drawing" width="440"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png) | <br> |
 
 ## Redesign
 
