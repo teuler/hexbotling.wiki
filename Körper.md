@@ -4,7 +4,7 @@
 
 Auf den folgenden Bildern ist der Rahmen dargestellt, der die Basis des Roboterkörpers bildet. Die _Coxa_-Elemente sind in den Rahmen integriert - anders als noch bei der Entwicklung der Beine vorgesehen. Mit den _Coxa_ am Rahmen wird der Roboter stabiler und eine Befestigung entfällt.
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png" alt="Drawing" width="840"/>](https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png)  
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/body_design.png)  
 
 Die Servo-Batterien (siehe auch [Stromversorgung](https://github.com/teuler/hexbotling/wiki/Stromversorgung)) sind unten im Rahmen eingehängt. Hinten im Rahmen ist Loch für einen Schalter für die Servo-Stromversorgung vorgesehen; die beiden Löcher vorne sind für die Montage zukünftiger Erweiterungen, z.B. Sensoren. Hinten auf dem Rahmen befinden sich Pfosten, auf die ein [servo2040](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)-Board von Pimoroni montiert wird. Es steuert u.a. die Servos. 
 
@@ -12,11 +12,11 @@ Vorne oben auf dem Rahmen ist Platz für einen zweiten Akku, um die Boards unabh
 
 Um den eher sperrigen Spannungswandler für die Servos zu montieren, habe ich einen Halter entworfen (rot im Bild unten), der unten hinten angebracht wird:
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png)  
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png)  
 
 Die folgenden Bilder zeigen den Roboter mit dem ersten Design der Beine (links) und nach der Überarbeitung (rechts; siehe auch [hier](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)); in beiden Fällen ohne Platinen und Akkus:
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png)  
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png)  
 
 
 ---
