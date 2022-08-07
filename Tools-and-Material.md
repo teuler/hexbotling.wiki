@@ -22,7 +22,7 @@ Switch | 1x | KCD11 toggle switch | e.g. ebay<br>~1 € | 1 €
 Voltage converter | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-up voltage converter (8 A) for servos | e.g. [Exp-Tech](https://www.exp-tech.de/module/spannungsregler/9383/5v-step-up-voltage-regulator-u3v70f5)<br>~18 € | 18 €
 | | | |
 | | | __Mechanical parts__ |
-Ball bearing| 12x | MR63ZZ miniature ball bearing, 3 x 6 x 2.5 mm | e.g. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<br>~8 € for 10 pieces | 16 €
+Ball bearing| 12x | MR63ZZ miniature ball bearing, 3 x 6 x 2.5 mm | e.g. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<br>~8 € for 10 pcs| 16 €
 Screws| 12x | M2 machine screws with nuts, 16 mm long | |
 Screws| 12x | M2 machine screws with nuts, 12 mm long | |
 Plastic parts | 6x | Set of parts for legs (see [here](https://github.com/teuler/hexbotling/wiki/Legs#assembly)) | |
