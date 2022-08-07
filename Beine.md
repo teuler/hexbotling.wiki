@@ -20,7 +20,6 @@ Abb. 1 - Entwurf eines Beins in OpenSCAD   |
 > [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Das Fußteil wurde nach den ersten Tests umgestaltet (siehe [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)).
 
 <br>
-<br>
 
 ## Zusammenbau
 
@@ -37,7 +36,6 @@ Abb. 2 - Zusammenbau   |
 > [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich.
 
 <br>
-<br>
 
 ## Erster Bewegungstest
 
@@ -51,6 +49,7 @@ Abb. 3 - Test |
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" align="centre" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png) | 
 
+<br>
 
 ## Redesign
 
