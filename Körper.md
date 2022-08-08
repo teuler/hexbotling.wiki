@@ -18,9 +18,11 @@ Abb. 2 - Rahmen von unten mit Halter für Spannungswandler (in OpenSCAD) |
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png) |
 
-Die folgenden Bilder zeigen den Roboter mit dem ersten Design der Beine (links, gelbe "Füße") und nach der Überarbeitung (rechts, grüne "Füße"); in beiden Fällen ohne Platinen und Akkus. Zu den Gründen der Überarbeitung, siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#redesign).
+Die folgenden Bilder (__Abb. 3__) zeigen den Roboter mit dem ersten Design der Beine (links, gelbe "Füße") und nach der Überarbeitung (rechts, grüne "Füße"); in beiden Fällen ohne Platinen und Akkus. Zu den Gründen der Überarbeitung, siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#redesign).
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png)  
+Abb. 3 - Vergleich des Bein-Designs (in OpenSCAD) |
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/complete_different_legs.png) |
 
 
 ---
