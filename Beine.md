@@ -53,7 +53,9 @@ Abb. 3 - Test |
 
 ## Redesign  
 
-...
+Bei den ersten Laufversuchen mit den montierten Servo-Akkus zeigte es sich, dass die Beine sich nicht komplett aufrichten können, da die Kraft der äußeren Servos nicht ausreicht. Um den Hebelarm zu verkürzen, wurde der Fuß (= _Tibia_ und _Tarsus_) so verändert, dass er unter dem _Femur_ steht (__Abb. 4__). Die Beine ragen damit nicht mehr so weit zu den Seiten aus und der Roboter wird etwas kompakter. Die neue Version des Fußes kann einfach gegen die alte ausgetauscht werden; an der Verbindungsstelle hat sich nichts geändert.
+
+Außerdem wurde der Fuß so geändert, dass eine Seite komplett flach ist und sich das Teil nun horizontal auf der Druckplattform anordnen und damit leichter drucken lässt.
 
 Abb. 4 - Bein-Entwürfe im Vergleich   |
 :--|
