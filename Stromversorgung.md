@@ -13,3 +13,8 @@ Abb. 1 - Montage des Spannungswandlers unten hinten.  |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power_pics.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power_pics.png) |
 
 Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material#material) aufgelistet.
+
+## Elektronik
+
+...
+
