@@ -2,7 +2,7 @@
 
 ## Design
 
-Auf den folgenden Bildern ist der Rahmen dargestellt, der die Basis des Roboterkörpers bildet. Die _Coxa_-Elemente sind in den Rahmen integriert - anders als noch bei der Entwicklung der Beine vorgesehen. Mit den _Coxa_ am Rahmen wird der Roboter stabiler und eine Befestigung entfällt.
+Auf den folgenden Bildern (__Abb. 1__) ist der Rahmen dargestellt, der die Basis des Roboterkörpers bildet. Die _Coxa_-Elemente sind in den Rahmen integriert - anders als noch bei der Entwicklung der Beine vorgesehen. Mit den _Coxa_ am Rahmen wird der Roboter stabiler und eine Befestigung entfällt.
 
 Abb. 1 - Entwurf des Körper-Rahmens in OpenSCAD   |
 :--|
@@ -12,9 +12,11 @@ Die Servo-Batterien (siehe auch [Stromversorgung](https://github.com/teuler/hexb
 
 Vorne oben auf dem Rahmen ist Platz für einen zweiten Akku, um die Boards unabhängig von der Servostromversorgung zu machen. Darüber kann ein zweites Board ("optional custom board") für zukünftige Erweiterungen angebracht werden.
 
-Um den eher sperrigen Spannungswandler für die Servos zu montieren, habe ich einen Halter entworfen (rot im Bild unten), der unten hinten angebracht wird:
+Um den eher sperrigen Spannungswandler für die Servos zu montieren, habe ich einen Halter entworfen (rot __Abb. 2__), der unten hinten angebracht wird.
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png)  
+Abb. 2 - Rahmen von unten mit Halter für Spannungswandler (in OpenSCAD) |
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/voltage_converter_holder_1.png) |
 
 Die folgenden Bilder zeigen den Roboter mit dem ersten Design der Beine (links, gelbe "Füße") und nach der Überarbeitung (rechts, grüne "Füße"); in beiden Fällen ohne Platinen und Akkus. Zu den Gründen der Überarbeitung, siehe [hier](https://github.com/teuler/hexbotling/wiki/Beine#redesign).
 
