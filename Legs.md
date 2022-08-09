@@ -34,7 +34,7 @@ Fig. 2 - Assembly |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png) | 
 ***
 
-> [<img align="left" src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Note: The holder for the _Coxa_ servo is now integrated into the frame of the robot; that is, you only need the servo holder once. However, the assembly is otherwise very similar, except that the _Coxa_ servo is mounted in the frame of the robot body.
+> [<img align="left" src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Note: The holder for the _Coxa_ servo is now integrated into the frame; you only need the servo holder once. However, the assembly is otherwise very similar.
 
 <br>
   
