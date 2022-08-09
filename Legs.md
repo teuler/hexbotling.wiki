@@ -2,7 +2,7 @@ Here is the [video](https://youtu.be/HZH1UBr0M4s) about this section.
 
 * [Design](https://github.com/teuler/hexbotling/wiki/Legs#design)
 * [Assemby](https://github.com/teuler/hexbotling/wiki/Legs#assembly)
-* [Testing](https://github.com/teuler/hexbotling/wiki/Legs#testing)
+* [First test](https://github.com/teuler/hexbotling/wiki/Legs#testing)
 * [Redesign](https://github.com/teuler/hexbotling/wiki/Legs#redesign)
 
 ## Design
@@ -17,7 +17,7 @@ Fig. 1 - Design of the leg in OpenSCAD   |
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png" align="centre" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png) |
 
-> [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Note: The foot was redesigned after the first tests (see [Redesign](https://github.com/teuler/hexbotling/wiki/Beine#Redesign)).
+> [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Note: The foot was redesigned after the first tests (see [Redesign](https://github.com/teuler/hexbotling/wiki/legs#Redesign)).
 
 <br> 
 
@@ -25,32 +25,42 @@ Fig. 1 - Design of the leg in OpenSCAD   |
 
 First, print the [servo holder](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) for _coxa_ and _femur_, as well as the parts for two braces ([top](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [bottom](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) and the [foot](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl) (_tibia + tarsus_). This requires two servos and the screws that come with the servos, plus some M2 machine screws including nuts and two ball bearings (__Fig. 2__). 
 
-The exact designations of all parts are listed [here](https://github.com/teuler/hexbotling/wiki/Beine#Tools-and-Material).
+The exact designations of all parts are listed [here](https://github.com/teuler/hexbotling/wiki/Tools-and-Material).
 
+The assembly of a leg is shown in the [video](https://youtu.be/HZH1UBr0M4s) starting at minute 1:30. For both servos, the servo horn must be positioned reasonably centrally, as shown in the video. The calibration follows later via software during testing.
+
+Fig. 2 - Assembly | 
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png) | 
 ***
 
-> [<img align="left" src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" alt="Drawing" width="40"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png)
-**NOTE: _The holder for the _Coxa_ servo is now integrated into the frame of the robot; that is, you only need the servo holder once. However, the assembly is otherwise very similar, except that the _Coxa_ servo is mounted in the frame of the robot body._**  
+> [<img align="left" src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Note: The holder for the _Coxa_ servo is now integrated into the frame of the robot; that is, you only need the servo holder once. However, the assembly is otherwise very similar, except that the _Coxa_ servo is mounted in the frame of the robot body.
 
-The exact designations of all parts are listed [below](https://github.com/teuler/hexbotling/wiki/Beine#material) and shown here:
-
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_1_wLabels.png)
-
-The assembly of a leg is shown in the [video](https://youtu.be/HZH1UBr0M4s) starting at minute 1:30; the finished leg looks like this:
-
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_2_wLabels.png)
-
-For both servos, the servo horn must be positioned reasonably centrally, as shown in the video. The calibration follows later via software during testing.
-
-## Testing
+<br>
+  
+## First test
 
 To quickly test the leg, it was connected to a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/). This was running the latest [Pimoroni version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) of the [MicroPython](https://micropython.org/) firmware (currently v1.18). 
 
 The script [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/calibrate_servos.py) facilitate the setting of the servos; to which angles and center points the servos will eventually be set depends on how the legs will be mounted on the robot's body, which is yet to be designed, and will be described in a later part. For testing, the servos were initially calibrated so that the _femur_ points straight away from the _coxa_ and _tibia/tarsus_ is pointed down at a right angle.
 
-The script [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/test_leg1.py) moves the leg testwise.
+The script [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/test_leg1.py) moves the leg test-wise, as can be seen in the [video](https://youtu.be/HZH1UBr0M4s) starting at minute 6:15.
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png)
+Fig. 3 - Test |  
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" align="centre" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png) | 
+
+<br>
+
+## Redesign  
+
+During the first running tests with the servo batteries mounted, it became apparent that the legs could not straighten completely because the force of the outer servos was not sufficient. To shorten the lever arm, the foot (= _tibia_ and _tarsus_) was changed so that it is below the _femur_ (__Fig. 4__). This means that the legs no longer protrude as far to the sides and the robot becomes somewhat more compact. The new version of the foot can easily be exchanged for the old one; nothing has changed at the connection point.
+
+In addition, the new [foot](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v2.stl) has been modified so that one side is completely flat and the part can now be arranged horizontally on the printing platform, making it easier to print. Since the flat side is now missing a block on which one side of the clamp sits, you need a small [adapter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v2_adapter_v1.stl) that simply "clicks" onto the flat side of the foot.
+
+Fig. 4 - Comparison of leg designs  |
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png) |
 
 ---
 Continue with Development of the body ...
