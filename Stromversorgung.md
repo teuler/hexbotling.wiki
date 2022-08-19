@@ -19,3 +19,8 @@ Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werk
 
 ...
 
+Abb. 2 - Stromversorgung des ferngesteuerten Roboters.  |
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_controlled.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_controlled.png) |
+
+
