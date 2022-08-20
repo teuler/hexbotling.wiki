@@ -1,6 +1,8 @@
 * [Stromversorgung der Servos](https://github.com/teuler/hexbotling/wiki/Stromversorgung#Servos)
 * [Stromversorgung der Elektronik](https://github.com/teuler/hexbotling/wiki/Stromversorgung#elektronik)
 
+Servos und Mikrocontroller sollen letztendlich unabhängig mit Spannung versorgt werden. Auf dem servo2040-Board sind die Spannungsversorgung des Mikrocontrollers und seiner Peripherie und der Servos verbunden. Diese Verbindung lässt sich auftrennen (siehe [Notes](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)), was ich hier gemacht habe. Damit können die Servos separat über die Klemmbuchse (`EXT`) versorgt werden; für den Mikrocontroller muss man etwa 5V über einen Pfostenstecker einspeisen.
+
 ## Servos
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png)
@@ -19,7 +21,7 @@ Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werk
 
 ### Testversion (ferngesteuert)
 
-... (siehe [hier](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)).
+In der Testversion des Roboters (für Details siehe [hier](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)) .
 
 
 
