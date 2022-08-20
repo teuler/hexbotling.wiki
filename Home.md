@@ -20,8 +20,9 @@ Siehe [ReadMe](https://github.com/teuler/hexbotling/blob/main/README.md).
 ├───boards                         PCB ...
 ├───code                           
 |    └───micropython               MicroPython-Code
-|        └───tests
-├───pictures                       Bilder für WiKi
+|        ├───robotling_lib         Funktionsbibliotheken
+|        └───tests                 Testskripte 
+├───pictures                       Bilder für Wiki
 └───printed_parts                  Druckbare Teile (.stl)
      └───openscad_files            Code für Teile (.scad) 
 ```
