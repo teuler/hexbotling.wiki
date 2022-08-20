@@ -17,10 +17,11 @@ Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werk
 
 ## Elektronik
 
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
 ...
 
 Abb. 2 - Stromversorgung des Roboters (ferngesteuerte Version).  |
 :--|
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote version_1.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png) |
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png) |
 
 
