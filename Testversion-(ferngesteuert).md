@@ -54,6 +54,8 @@ CMD_POWER_DOWN      = const(99)
 #
 ```
 
+Zentral für den Austausch von Nachrichten (Kommandos und Statusmeldungen) ist das Modul [`messenger.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/robotling_lib/misc/messenger.py). Es stellt die Klasse `Messenger` in einer Version für MicroPython (`MessengerUART`) und einer für Standard-Python (`MessengerCOM`) zur Verfügung. Es verpackt eine Liste von nummerischen Parametern in eine ASCII-kodierte Repräsentation, die leicht über eine serielle Verbindung verschickt werden kann. 
+
 ## Troubleshooting
 
 - Eine sehr nützliche Anleitung zum Paaren und Einstellen von Bluetoothmodulen wie HC-05 findet man [hier](https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module).
