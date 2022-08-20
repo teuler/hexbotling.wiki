@@ -62,14 +62,8 @@ Abb. 4 - Bein-Entwürfe im Vergleich   |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png) |
 
 ---
-p {
-  display: flex;
-  justify-content: space-between;
-}
-<p>
-  <span>This text is left aligned</span>
-  <span>This text is right aligned</span>
-</p>
+<p style="text-align: left; width:49%; display: inline-block;">LEFT</p>
+<p style="text-align: right; width:50%;  display: inline-block;">RIGHT</p>
 
 
 <span class="right"><a href="https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material">&lt;&lt; Werkzeuge & Material</a></span><span class="left"><a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">Entwicklung des Körpers &gt;&gt;</a></span>
