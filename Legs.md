@@ -63,4 +63,4 @@ Fig. 4 - Comparison of leg designs  |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png) |
 
 ---
-Continue with Development of the body ...
+<p align="center"><a href="https://github.com/teuler/hexbotling/wiki/Tools-and-Material">&lt;&lt; Tools & Materials</a> | <a href="https://github.com/teuler/hexbotling/wiki/body">Development of the body &gt;&gt;</a></p>
