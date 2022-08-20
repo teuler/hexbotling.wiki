@@ -27,4 +27,4 @@ Abb. 2 - Stromversorgung des Roboters (ferngesteuerte Version).  |
 
 ---
 <p align="center">
-<a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">Entwicklung des Körpers &gt;&gt;</a> | <a href="https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)">Testversion (ferngesteuert) &gt;&gt;</a></p>
+<a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">&lt;&lt; Entwicklung des Körpers</a> | <a href="https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)">Testversion (ferngesteuert) &gt;&gt;</a></p>
