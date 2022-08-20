@@ -69,30 +69,8 @@ Abb. 4 - Bein-Entwürfe im Vergleich   |
 </tr>
 </table> 
 
-<html>
-   <head>
-      <style>
-         th, td {
-            border: 1px solid black;
-         }
-      </style>
-   </head>
-
-   <body>
-      <h1>Programming Languages</h1>
-      <table style="width:100%; border: 1px solid black">
-         <tr>
-            <th>Language</th>
-            <th>Release Year</th>
-         </tr>
-         <tr>
-            <td>Java</td>
-            <td>1995</td>
-         </tr>
-         <tr>
-            <td>Pascal</td>
-            <td>1970</td>
-         </tr>
-      </table>
-   </body>
-</html>
+.hi {
+  background: linear-gradient(225deg, lightpink, lightblue);
+  border: thick dotted purple;
+} 
+Happy <span class="hi">Birthday</span> my friend!
