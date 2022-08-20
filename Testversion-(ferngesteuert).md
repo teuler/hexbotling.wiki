@@ -11,11 +11,9 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 
 __Spannungsversorgung des Mikrocontrollers__ - Der `5V`-Pin ist mit einem der `(+)`-Pins der Servoleiste verbunden. Eine Schottky-Diode sorgt dafür, dass Strom vom USB-Abschluss in Richtung Servoakkus fließt.
 
-#### Bluetooth-Verbindung
-Ein Bluetooth-Modul (z.B. [HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)) wird ebenfalls über die Servoleiste mit Strom versorgt und kommuniziert mit dem Mikrocontroller über die GPIO-Pins `12` (-> `TXD`) und `13` (-> `RXD`). Über diese lässt sich beim rp2040-Controller der UART-Port `0` ansprechen. Das Gegenstück des Moduls ist über ein USB-UART-Interface (z.B. []()) mit einem PC verbunden.
+__Bluetooth-Verbindung__ - Ein Bluetooth-Modul (z.B. [HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)) wird ebenfalls über die Servoleiste mit Strom versorgt und kommuniziert mit dem Mikrocontroller über die GPIO-Pins `12` (-> `TXD`) und `13` (-> `RXD`). Über diese lässt sich beim rp2040-Controller der UART-Port `0` ansprechen. Das Gegenstück des Moduls ist über ein USB-UART-Interface (z.B. []()) mit einem PC verbunden.
 
-#### LED
-Eine LED ist über einen Widerstand an `GPIO17` angeschlossen. Sie ist für das Debuggen nützlich, z.B. um zu visualisieren, wann der Roboter ein neues Kommando bekommen hat und wie lange es dauerte, es zu verarbeiten. Hierfür sind die LEDs des servo2040-Boards wegen des Overheads bei deren Ansteuerung nicht gut geeignet.
+__LED__ - Eine LED ist über einen Widerstand an `GPIO17` angeschlossen. Sie ist für das Debuggen nützlich, z.B. um zu visualisieren, wann der Roboter ein neues Kommando bekommen hat und wie lange es dauerte, es zu verarbeiten. Hierfür sind die LEDs des servo2040-Boards wegen des Overheads bei deren Ansteuerung nicht gut geeignet.
 
 Abb. 1 - Stromversorgung des Roboters (ferngesteuerte Version).  |
 :--|
