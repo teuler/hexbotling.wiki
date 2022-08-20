@@ -1,4 +1,4 @@
-Beim fertigen Roboter soll das servo2040-Board (_Server_) die Steuerung der Servos und die Verabeitung bestimmter Sensoren übernehmen. Ein zweiter Mikrocontroller (_Client_) übernimmt das "Denken" und steuert den Roboter, in dem er einfache Kommandos über die eine serielle Verbindung an das servo2040-Board schickt. 
+Beim fertigen Roboter soll das servo2040-Board (_Server_) die Steuerung der Servos und die Verarbeitung bestimmter Sensoren übernehmen. Ein zweiter Mikrocontroller (_Client_) übernimmt das "Denken" und steuert den Roboter, in dem er einfache Kommandos über die eine serielle Verbindung an das servo2040-Board schickt. 
 
 Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwickeln, habe ich mich zunächst auf eine Testversion konzentriert, bei der die seriellen Kommandos über eine Bluetooth-Verbindung von einem PC geschickt werden. Am PC hängt ein Gamecontroller. Ein das Python-Skript [`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py) übersetzt Joystick-Bewegungen etc. in Kommandos und schickt sie per Bluetooth direkt an das servo2040-Board.
 
