@@ -11,9 +11,9 @@ Servos und Mikrocontroller sollen letztendlich unabhängig mit Spannung versorgt
 
 Besonders beim Anlaufen ziehen die 12 Servos ordentlich Strom. Zunächst habe ich es naiv mit einem einzelnen 18650-Lithium-Ionen-Akku probiert, dessen Schutzschaltung jedoch beim Starten der Servos sofort ein sprang ... - gut zu wissen, dass die Schaltung funktioniert. Daher habe ich einen zweiten Akku parallel geschaltet (siehe Zeichnung rechts); hiermit laufen die Servos nun zuverlässig.
 
-Zwischen den Akkus und dem Servo-Stromanschluss (`EXT`) des servo2040-Boards, ist ein 5V step-up Spannungswandler geschaltet, der bis zu 8 A liefern kann. Ein Kippschalter, der in den Rahmen des Roboters eingelassen ist, trennt die Akkus vom Spannungswandler (__Abb. 1__).
+Zwischen den Akkus und dem Servo-Stromanschluss (`EXT`) des servo2040-Boards, ist ein 5V step-up Spannungswandler geschaltet, der bis zu 8 A liefern kann. Ein Kippschalter, der in den Rahmen des Roboters eingelassen ist, trennt die Akkus vom Spannungswandler (__Abb. 4.1__).
 
-Abb. 1 - Montage des Spannungswandlers unten hinten.  |
+Abb. 4.1 - Montage des Spannungswandlers unten hinten.  |
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power_pics.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power_pics.png) |
 
