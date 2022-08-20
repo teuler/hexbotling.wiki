@@ -24,7 +24,38 @@ Abb. 1 - Verkabelung der Testversion des Roboters.  |
 
 ## MicroPython-Code
 
-Der MicroPython-Code findet sich im Ordner [`code/micropython-server`](https://github.com/teuler/hexbotling/tree/main/code/micropython-server).
+Der MicroPython-Code findet sich im Ordner [`code/micropython-server`](https://github.com/teuler/hexbotling/tree/main/code/micropython-server). Wenn [`main.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/main.py) automatisch startet, bringt es den Roboter in eine neutrale Position und wartet auf Kommandos via UART0. Eintreffende Kommandos werden verarbeitet; der Roboter antwortet mit einer Statusmeldung (`CMD_STA`).  
+
+Der aktuelle Satz von Kommandos ist in [hbxl_global.py](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/hxbl_global.py) beschrieben:
+```
+# Commands
+# (to control the server (running on the servo2040 board); a subset of these
+#  commands is also used internally to control the walk engine)
+CMD_NONE            = const(0)
+# Nothing to do, no parameters
+#
+CMD_STOP            = const(1)
+# Stop the robot immediately, no parameters
+#
+CMD_MOVE            = const(2)
+# Move robot; direction and velocity depends on the parameters:
+# `dir`:   with `dir` < 0 a left and `dir` > 0 a right turn, and `dir` size
+#          giving the turning strength (0 <= |`dir`| <= 100)
+#          e.g. 100=turn in place, 20=walk in a shallow curve).
+# `vel`:   with 1 <= `vel` <= 125 and `vel` == 50 normal velocity
+# `rev`:   1=reverse movement, 0=normal
+# `lift`:  leg lift in [°]
+#
+CMD_STA             = const(20)
+# Acknowledge command and return status:
+# `cmdID`: ID of last received command
+# `sLoad`: Current servo load in [A*10]
+# 'sVolt': Voltage of servo battery in [V*10]
+#
+CMD_POWER_DOWN      = const(99)
+# Bring legs in resting position and power down
+#
+```
 
 ## Troubleshooting
 
