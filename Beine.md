@@ -23,13 +23,13 @@ Abb. 2.1 - Entwurf eines Beins in OpenSCAD   |
 
 ## Zusammenbau
 
-Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2 Maschinenschrauben inkl. Muttern und zwei Kugellager (__Abb. 2__). 
+Zunächst druckt man die [Servohalter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_coxa_femur_v1.stl) für _Coxa_ und _Femur_, sowie die Teile für zwei Klammern ([oben](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_top_v1.stl), [unten](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_link_bottom_v1.stl)) und den [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v1.stl). Dazu benötigt man zwei Servos und die Schrauben, die mit dem Servo geliefert werden, außerdem einige M2 Maschinenschrauben inkl. Muttern und zwei Kugellager (__Abb. 2.2__). 
 
 Die genauen Bezeichnungen aller Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) aufgelistet.
 
 Der Zusammenbau eines Beins wird im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 1:30 gezeigt. Bei den beiden Servos muss das Servohorn einigermaßen mittig aufgesetzt werden, so wie im Video gezeigt. Die Kalibrierung folgt später per Software beim Testen.
 
-Abb. 2 - Zusammenbau   | 
+Abb. 2.2 - Zusammenbau   | 
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png) | 
 
@@ -45,7 +45,7 @@ Das Skript [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/mai
 
 Das Skript [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/tests/test_leg1.py) bewegt das Bein testweise, wie im [Video](https://youtu.be/HZH1UBr0M4s) ab Minute 6:15 zu sehen ist.
 
-Abb. 3 - Test |  
+Abb. 2.3 - Test |  
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png" align="centre" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3.png) | 
 
@@ -53,11 +53,11 @@ Abb. 3 - Test |
 
 ## Redesign  
 
-Bei den ersten Laufversuchen mit den montierten Servo-Akkus zeigte es sich, dass die Beine sich nicht komplett aufrichten können, da die Kraft der äußeren Servos nicht ausreicht. Um den Hebelarm zu verkürzen, wurde der Fuß (= _Tibia_ und _Tarsus_) so verändert, dass er unter dem _Femur_ steht (__Abb. 4__). Die Beine ragen damit nicht mehr so weit zu den Seiten aus und der Roboter wird etwas kompakter. Die neue Version des Fußes kann einfach gegen die alte ausgetauscht werden; an der Verbindungsstelle hat sich nichts geändert.
+Bei den ersten Laufversuchen mit den montierten Servo-Akkus zeigte es sich, dass die Beine sich nicht komplett aufrichten können, da die Kraft der äußeren Servos nicht ausreicht. Um den Hebelarm zu verkürzen, wurde der Fuß (= _Tibia_ und _Tarsus_) so verändert, dass er unter dem _Femur_ steht (__Abb. 2.4__). Die Beine ragen damit nicht mehr so weit zu den Seiten aus und der Roboter wird etwas kompakter. Die neue Version des Fußes kann einfach gegen die alte ausgetauscht werden; an der Verbindungsstelle hat sich nichts geändert.
 
 Außerdem wurde der neue [Fuß](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v2.stl) so geändert, dass eine Seite komplett flach ist und sich das Teil nun horizontal auf der Druckplattform anordnen und damit leichter drucken lässt. Da nun auf der flachen Seite ein Block fehlt, auf dem die eine Seite der Klammer sitzt, benötigt man einen kleinen [Adapter](https://github.com/teuler/hexbotling/blob/main/printed_parts/leg_tibia_tarsus_v2_adapter_v1.stl), der einfach auf die flache Seite des Fußes "geklickt" wird.
 
-Abb. 4 - Bein-Entwürfe im Vergleich   |
+Abb. 2.4 - Bein-Entwürfe im Vergleich   |
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png) |
 
