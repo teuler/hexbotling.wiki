@@ -16,7 +16,7 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 
 * __LED__ - Eine LED ist über einen Widerstand an `GPIO17` angeschlossen. Sie ist für das Debuggen nützlich, z.B. um zu visualisieren, wann der Roboter ein neues Kommando bekommen hat und wie lange es dauerte, es zu verarbeiten. Hierfür sind die LEDs des servo2040-Boards wegen des Overheads bei deren Ansteuerung nicht gut geeignet.
 
-Abbildung 5.1 zeigt die Verkabelung des servo2040-Boards (links) und die Nummerierung der Servomotoren des Roboters (rechts).
+Die Verkabelung des servo2040-Boards und die Nummerierung der Servomotoren des Roboters sind unten dargestellt (__Abb. 5.1__).
 
 Abb. 5.1 - Verkabelung der Testversion des Roboters.  |
 :--|
