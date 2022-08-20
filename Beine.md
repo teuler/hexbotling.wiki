@@ -64,7 +64,7 @@ Abb. 4 - Bein-Entwürfe im Vergleich   |
 ---
 <table style="width:100%">
 <tr>
-  <td><p align="left"><a href="https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material">&lt;&lt; Werkzeuge & Material</a></p></td>
+  <td style="width:70%"><p align="left"><a href="https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material">&lt;&lt; Werkzeuge & Material</a></p></td>
   <td><p align="right"><a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">Entwicklung des Körpers &gt;&gt;</a></p></td>
 </tr>
 </table> 
