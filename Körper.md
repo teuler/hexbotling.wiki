@@ -28,5 +28,5 @@ Abb. 3 - Vergleich des Bein-Designs (in OpenSCAD) |
 
 
 ---
-[<< Beine](https://github.com/teuler/hexbotling/wiki/Beine) | [Stromversorgung der Servos >>](https://github.com/teuler/hexbotling/wiki/Stromversorgung-(Servos))
+[<< Entwicklung der Beine](https://github.com/teuler/hexbotling/wiki/Beine) | [Stromversorgung der Servos >>](https://github.com/teuler/hexbotling/wiki/Stromversorgung-(Servos))
 
