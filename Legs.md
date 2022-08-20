@@ -42,9 +42,9 @@ Fig. 2.2 - Assembly |
 
 To quickly test the leg, it was connected to a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/). This was running the latest [Pimoroni version](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.6) of the [MicroPython](https://micropython.org/) firmware (currently v1.18). 
 
-The script [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/calibrate_servos.py) facilitate the setting of the servos; to which angles and center points the servos will eventually be set depends on how the legs will be mounted on the robot's body, which is yet to be designed, and will be described in a later part. For testing, the servos were initially calibrated so that the _femur_ points straight away from the _coxa_ and _tibia/tarsus_ is pointed down at a right angle.
+The script [`calibrate_servos.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/tests/calibrate_servos.py) facilitate the setting of the servos; to which angles and center points the servos will eventually be set depends on how the legs will be mounted on the robot's body, which is yet to be designed, and will be described in a later part. For testing, the servos were initially calibrated so that the _femur_ points straight away from the _coxa_ and _tibia/tarsus_ is pointed down at a right angle.
 
-The script [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython/tests/test_leg1.py) moves the leg test-wise, as can be seen in the [video](https://youtu.be/HZH1UBr0M4s) starting at minute 6:15.
+The script [`test_leg1.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/tests/test_leg1.py) moves the leg test-wise, as can be seen in the [video](https://youtu.be/HZH1UBr0M4s) starting at minute 6:15.
 
 Fig. 2.3 - Test |  
 :--|
