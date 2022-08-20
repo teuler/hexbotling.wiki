@@ -20,7 +20,7 @@ Battery case | 2x | BH-18650-PC case for 18650 lithium-ionen cells<br>_Important
 Rechargeable batteries | 2x | 18650 lithium-ionen cell with protection circuit | e.g. [Ansmann](https://www.reichelt.de/industriezelle-li-ion-18650-3-6-v-3500-mah-button-top-ans-1307-0001-p257714.html)<br>~16 € per piece | 32 €
 Switch | 1x | KCD11 toggle switch | e.g. ebay<br>~1 € | 1 €
 Voltage converter | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-up voltage converter (8 A) for servos | e.g. [Exp-Tech](https://www.exp-tech.de/module/spannungsregler/9383/5v-step-up-voltage-regulator-u3v70f5)<br>~18 € | 18 €
-Resistor(s) | | 1x 330 | |
+Resistor(s) | | 1x 330&#8486; | |
 | | | |
 Bluetooth-<br>module | 2x | e.g. HC-05 | e.g. [Makershop](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)<br>~5 € per piece | 10 €
 | | | |
