@@ -31,7 +31,5 @@ Plastikteil | 1x | den [Halter](https://github.com/teuler/hexbotling/blob/main/p
 | | | __Material__ |
 Filament | 1x | 750g PLA-Filament | | 30 €
 ---
-  |  |
-:---|---:|
-| | [Entwicklung der Beine >>](https://github.com/teuler/hexbotling/wiki/Beine)
+<a href="[Link-Ziel](https://github.com/teuler/hexbotling/wiki/Beine)" align="right" >Entwicklung der Beine >></a>
 
