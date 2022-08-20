@@ -26,7 +26,7 @@ Abb. 1 - Verkabelung der Testversion des Roboters.  |
 
 Der MicroPython-Code findet sich im Ordner [`code/micropython-server`](https://github.com/teuler/hexbotling/tree/main/code/micropython-server). Wenn [`main.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/main.py) automatisch startet, bringt es den Roboter in eine neutrale Position und wartet auf Kommandos via UART0. Eintreffende Kommandos werden verarbeitet; der Roboter antwortet mit einer Statusmeldung (`CMD_STA`).  
 
-Der aktuelle Satz von Kommandos ist in [hbxl_global.py](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/hxbl_global.py) beschrieben:
+Der aktuelle Satz von Kommandos ist in `[hbxl_global.py](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/hxbl_global.py)` beschrieben:
 ```
 CMD_NONE            = const(0)
 # Nothing to do, no parameters
