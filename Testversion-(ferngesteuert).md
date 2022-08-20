@@ -9,8 +9,7 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
 
-#### Spannungsversorgung des Mikrocontrollers
-Der `5V`-Pin ist mit einem der `(+)`-Pins der Servoleiste verbunden. Eine Schottky-Diode sorgt dafür, dass Strom vom USB-Abschluss in Richtung Servoakkus fließt.
+__Spannungsversorgung des Mikrocontrollers__ - Der `5V`-Pin ist mit einem der `(+)`-Pins der Servoleiste verbunden. Eine Schottky-Diode sorgt dafür, dass Strom vom USB-Abschluss in Richtung Servoakkus fließt.
 
 #### Bluetooth-Verbindung
 Ein Bluetooth-Modul (z.B. [HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)) wird ebenfalls über die Servoleiste mit Strom versorgt und kommuniziert mit dem Mikrocontroller über die GPIO-Pins `12` (-> `TXD`) und `13` (-> `RXD`). Über diese lässt sich beim rp2040-Controller der UART-Port `0` ansprechen. Das Gegenstück des Moduls ist über ein USB-UART-Interface (z.B. []()) mit einem PC verbunden.
