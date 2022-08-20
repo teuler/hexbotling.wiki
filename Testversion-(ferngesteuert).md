@@ -8,8 +8,11 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
 
-### Spannungsversorgung des Mikrocontrollers
+#### Spannungsversorgung des Mikrocontrollers
 Der `5V`-Pin ist mit einem der `(+)`-Pins der Servoleiste verbunden. Eine Schottky-Diode sorgt dafür, dass Strom vom USB-Abschluss in Richtung Servoakkus fließt.
+
+#### Bluetooth-Verbindung
+Ein Bluetooth-Modul ([HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/] wird ebenfalls über die Servoleiste mit Strom versorgt. 
 
 Abb. 1 - Stromversorgung des Roboters (ferngesteuerte Version).  |
 :--|
