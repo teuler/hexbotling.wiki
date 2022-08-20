@@ -24,7 +24,7 @@ Abb. 1 - Verkabelung der Testversion des Roboters.  |
 
 ## MicroPython-Code
 
-Der MicroPython-Code findet sich im Ordner (`code/micropython-server`)[https://github.com/teuler/hexbotling/tree/main/code/micropython-server].
+Der MicroPython-Code findet sich im Ordner [`code/micropython-server`](https://github.com/teuler/hexbotling/tree/main/code/micropython-server).
 
 ## Troubleshooting
 
