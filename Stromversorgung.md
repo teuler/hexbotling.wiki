@@ -19,13 +19,8 @@ Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werk
 
 ### Testversion (ferngesteuert)
 
-(siehe [
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
-...
+... (siehe [hier](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)).
 
-Abb. 2 - Stromversorgung des Roboters (ferngesteuerte Version).  |
-:--|
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png) |
 
 
 ---
