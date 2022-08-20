@@ -62,7 +62,8 @@ Abb. 4 - Bein-Entwürfe im Vergleich   |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_comparison.png) |
 
 ---
-<p align="left"><a href="https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material">&lt;&lt; Werkzeuge & Material</a></p>
-<p align="left"><a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">Entwicklung des Körpers &gt;&gt;</a></p>
+<span class="left"><a href="https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material">&lt;&lt; Werkzeuge & Material</a></span>
+<span class="right"><a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">Entwicklung des Körpers &gt;&gt;</a></span>
+
 
 [<< Werkzeuge & Material](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) | [Entwicklung des Körpers >>](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper)
