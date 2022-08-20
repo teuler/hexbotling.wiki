@@ -64,5 +64,22 @@ Abb. 4 - Bein-Entwürfe im Vergleich   |
 ---
 <p align="center"><a href="https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material">&lt;&lt; Werkzeuge & Material</a> | <a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">Entwicklung des Körpers &gt;&gt;</a></p>
 
+ <table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+</table> 
 
 [<< Werkzeuge & Material](https://github.com/teuler/hexbotling/wiki/Werkzeuge-und-Material) | [Entwicklung des Körpers >>](https://github.com/teuler/hexbotling/wiki/K%C3%B6rper)
