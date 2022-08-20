@@ -17,6 +17,9 @@ Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werk
 
 ## Elektronik
 
+### Testversion (ferngesteuert)
+
+(siehe [
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
 ...
 
