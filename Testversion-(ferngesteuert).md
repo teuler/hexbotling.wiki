@@ -28,9 +28,6 @@ Der MicroPython-Code findet sich im Ordner [`code/micropython-server`](https://g
 
 Der aktuelle Satz von Kommandos ist in [hbxl_global.py](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/hxbl_global.py) beschrieben:
 ```
-# Commands
-# (to control the server (running on the servo2040 board); a subset of these
-#  commands is also used internally to control the walk engine)
 CMD_NONE            = const(0)
 # Nothing to do, no parameters
 #
