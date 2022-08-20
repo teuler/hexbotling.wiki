@@ -68,3 +68,31 @@ Abb. 4 - Bein-Entwürfe im Vergleich   |
   <td><p align="right"><a href="https://github.com/teuler/hexbotling/wiki/K%C3%B6rper">Entwicklung des Körpers &gt;&gt;</a></p></td>
 </tr>
 </table> 
+
+<html>
+   <head>
+      <style>
+         th, td {
+            border: 1px solid black;
+         }
+      </style>
+   </head>
+
+   <body>
+      <h1>Programming Languages</h1>
+      <table style="width:100px; border: 1px solid black">
+         <tr>
+            <th>Language</th>
+            <th>Release Year</th>
+         </tr>
+         <tr>
+            <td>Java</td>
+            <td>1995</td>
+         </tr>
+         <tr>
+            <td>Pascal</td>
+            <td>1970</td>
+         </tr>
+      </table>
+   </body>
+</html>
