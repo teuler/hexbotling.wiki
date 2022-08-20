@@ -36,4 +36,4 @@ Plastic part | 1x | [holder](https://github.com/teuler/hexbotling/blob/main/prin
 Filament | 1x | 750g PLA filament | | 30 €
 
 ---
-Continue to [Design of the legs](https://github.com/teuler/hexbotling/wiki/legs) ...
+<p align="center"><a href="https://github.com/teuler/hexbotling/wiki/legs">Design of the legs &gt;&gt;</a></p>
