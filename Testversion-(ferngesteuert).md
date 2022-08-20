@@ -2,6 +2,7 @@ Beim fertigen Roboter soll das servo2040-Board (_Server_) die Steuerung der Serv
 
 Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwickeln, habe ich mich zunächst auf eine Testversion konzentriert, bei der die seriellen Kommandos über eine Bluetooth-Verbindung von einem PC geschickt werden. Am PC hängt ein Gamecontroller. Ein das Python-Skript [`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py) übersetzt Joystick-Bewegungen etc. in Kommandos und schickt sie per Bluetooth direkt an das servo2040-Board.
 
+* [Anschlüsse](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#Anschlüsse)
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
 
