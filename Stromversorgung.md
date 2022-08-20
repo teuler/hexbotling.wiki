@@ -3,7 +3,7 @@
 
 ## Servos
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png" alt="Drawing" width="400" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png)
 
 Besonders beim Anlaufen ziehen die 12 Servos ordentlich Strom. Zunächst habe ich es naiv mit einem einzelnen 18650-Lithium-Ionen-Akku probiert, dessen Schutzschaltung jedoch beim Starten der Servos sofort einsprang (gut zu wissen, dass die Schaltung funktioniert). Daher habe ich einen zweiten Akku parallel geschaltet (siehe Zeichnung rechts); hiermit laufen die Servos nun zuverlässig.
 
@@ -17,7 +17,7 @@ Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werk
 
 ## Elektronik
 
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="400" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
 ...
 
 Abb. 2 - Stromversorgung des Roboters (ferngesteuerte Version).  |
