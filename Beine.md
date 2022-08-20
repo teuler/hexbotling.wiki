@@ -80,7 +80,7 @@ Abb. 4 - Bein-Entwürfe im Vergleich   |
 
    <body>
       <h1>Programming Languages</h1>
-      <table style="width:100px; border: 1px solid black">
+      <table style="width:100%; border: 1px solid black">
          <tr>
             <th>Language</th>
             <th>Release Year</th>
