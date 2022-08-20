@@ -3,6 +3,7 @@ Beim fertigen Roboter soll das servo2040-Board (_Server_) die Steuerung der Serv
 Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwickeln, habe ich mich zunächst auf eine Testversion konzentriert, bei der die seriellen Kommandos über eine Bluetooth-Verbindung von einem PC geschickt werden. Am PC hängt ein Gamecontroller. Ein das Python-Skript [`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py) übersetzt Joystick-Bewegungen etc. in Kommandos und schickt sie per Bluetooth direkt an das servo2040-Board.
 
 * [Verkabelung](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#Verkabelung)
+* [MicroPython-Code](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#MicroPython-Code)
 * [Troubleshooting](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#Troubleshooting)
 
 ## Verkabelung
@@ -20,6 +21,10 @@ Abbildung 1 zeigt die Verkabelung des servo2040-Boards (links) und die Nummerier
 Abb. 1 - Verkabelung der Testversion des Roboters.  |
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png) |
+
+## MicroPython-Code
+
+Der MicroPython-Code findet sich im Ordner (`code/micropython-server`)[https://github.com/teuler/hexbotling/tree/main/code/micropython-server].
 
 ## Troubleshooting
 
