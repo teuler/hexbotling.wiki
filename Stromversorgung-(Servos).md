@@ -25,3 +25,5 @@ Abb. 2 - Stromversorgung des Roboters (ferngesteuerte Version).  |
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png) |
 
 
+---
+<p align="center"><a href="https://github.com/teuler/hexbotling/wiki/Beine">&lt;&lt; Entwicklung der Beine</a> | <a href="https://github.com/teuler/hexbotling/wiki/Stromversorgung-(Servos)">Stromversorgung der Servos &gt;&gt;</a></p>
