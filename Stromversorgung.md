@@ -7,9 +7,9 @@ Servos und Mikrocontroller sollen letztendlich unabhängig mit Spannung versorgt
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/servo_power.png)
 
-Besonders beim Anlaufen ziehen die 12 Servos ordentlich Strom. Zunächst habe ich es naiv mit einem einzelnen 18650-Lithium-Ionen-Akku probiert, dessen Schutzschaltung jedoch beim Starten der Servos sofort einsprang (gut zu wissen, dass die Schaltung funktioniert). Daher habe ich einen zweiten Akku parallel geschaltet (siehe Zeichnung rechts); hiermit laufen die Servos nun zuverlässig.
+Besonders beim Anlaufen ziehen die 12 Servos ordentlich Strom. Zunächst habe ich es naiv mit einem einzelnen 18650-Lithium-Ionen-Akku probiert, dessen Schutzschaltung jedoch beim Starten der Servos sofort einsprang ... - gut zu wissen, dass die Schaltung funktioniert. Daher habe ich einen zweiten Akku parallel geschaltet (siehe Zeichnung rechts); hiermit laufen die Servos nun zuverlässig.
 
-Zwischen den Akkus und dem Servo-Stromanschluss des servo2040-Boards, ist ein 5V step-up Spannungswandler geschaltet, der bis zu 8 A liefern kann. Ein Kippschalter, der in den Rahmen des Roboters eingelassen ist, trennt die Akkus vom Spannungswandler (__Abb. 1__).
+Zwischen den Akkus und dem Servo-Stromanschluss (`EXT`) des servo2040-Boards, ist ein 5V step-up Spannungswandler geschaltet, der bis zu 8 A liefern kann. Ein Kippschalter, der in den Rahmen des Roboters eingelassen ist, trennt die Akkus vom Spannungswandler (__Abb. 1__).
 
 Abb. 1 - Montage des Spannungswandlers unten hinten.  |
 :--|
@@ -21,9 +21,7 @@ Die notwendigen Teile sind [hier](https://github.com/teuler/hexbotling/wiki/Werk
 
 ### Testversion (ferngesteuert)
 
-In der Testversion des Roboters (für Details siehe [hier](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)) .
-
-
+In der [ferngesteuerten Testversion](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)) des Roboters wird der Einfachheit halber alles über die Servoakkus mit 5V versorgt
 
 ---
 <p align="center">
