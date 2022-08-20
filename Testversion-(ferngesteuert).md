@@ -5,6 +5,7 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 * [Verkabelung](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#Verkabelung)
 
 ## Verkabelung
+## Troubleshooting
 
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png" alt="Drawing" width="500" align="right"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_2.png)
 
@@ -12,12 +13,17 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 Der `5V`-Pin ist mit einem der `(+)`-Pins der Servoleiste verbunden. Eine Schottky-Diode sorgt dafür, dass Strom vom USB-Abschluss in Richtung Servoakkus fließt.
 
 #### Bluetooth-Verbindung
-Ein Bluetooth-Modul ([HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/] wird ebenfalls über die Servoleiste mit Strom versorgt. 
+Ein Bluetooth-Modul ([HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)) wird ebenfalls über die Servoleiste mit Strom versorgt und kommuniziert mit dem Mikrocontroller über die GPIO-Pins `12` (-> `TXD`) und `13` (-> `RXD`). Über diese lässt sich beim rp2040-Controller der UART-Port `0` ansprechen. Das Gegenstück des Moduls ist über ein USB-UART-Interface (z.B. []()) mit einem PC verbunden.
+
+https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module
 
 Abb. 1 - Stromversorgung des Roboters (ferngesteuerte Version).  |
 :--|
 [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/setup_remote_version_1.png) |
 
+## Troubleshooting
+
+- Eine sehr nützliche Anleitung zum Paaren und Einstellen von Bluetoothmodulen wie HC-05 findet man [hier](https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module).
 
 ---
 <p align="center">
