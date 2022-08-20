@@ -49,7 +49,7 @@ CMD_MOVE            = const(2)
 # `sLoad`: Current servo load in [A*10]
 # 'sVolt': Voltage of servo battery in [V*10]
 #
-CMD_POWER_DOWN      = const(99)
+# CMD_POWER_DOWN      = const(99)
 # Bring legs in resting position and power down
 #
 ```
