@@ -1,7 +1,9 @@
 * [Stromversorgung der Servos](https://github.com/teuler/hexbotling/wiki/Stromversorgung#Servos)
 * [Stromversorgung der Elektronik](https://github.com/teuler/hexbotling/wiki/Stromversorgung#elektronik)
 
-Servos und Mikrocontroller sollen letztendlich unabhängig mit Spannung versorgt werden. Auf dem [servo2040-Board](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571) sind die Spannungsversorgung des Mikrocontrollers (und seiner Peripherie) und der Servos miteinander verbunden. Diese Verbindung lässt sich auftrennen (siehe [Notes](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)), was ich hier gemacht habe. Dann können die Servos separat über die Klemmbuchse (`EXT`) versorgt werden. Für den Mikrocontroller muss man 5V über einen Pfostenstecker (mit `5V` markiert) einspeisen. Achtung: Wenn ein USB-Kabel angeschlossen ist, übernimmt es die Versorgung des Mikrocontrollers (und des `5V`-Pins)!
+Servos und Mikrocontroller sollen letztendlich unabhängig mit Spannung versorgt werden. Auf dem [servo2040-Board](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571) sind die Spannungsversorgung des Mikrocontrollers (und seiner Peripherie) und der Servos miteinander verbunden. Diese Verbindung lässt sich auftrennen (siehe [Notes](https://shop.pimoroni.com/products/servo-2040?variant=39800591679571)), was ich hier gemacht habe. Dann können die Servos separat über die Klemmbuchse (`EXT`) versorgt werden. Für den Mikrocontroller muss man 5V über einen Pfostenstecker (mit `5V` markiert) einspeisen. 
+
+Achtung: Wenn ein USB-Kabel angeschlossen ist, übernimmt es die Versorgung des Mikrocontrollers (und des `5V`-Pins)!
 
 ## Servos
 
