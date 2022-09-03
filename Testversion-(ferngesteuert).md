@@ -4,6 +4,7 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 
 * [Verkabelung](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#Verkabelung)
 * [MicroPython-Code](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#MicroPython-Code)
+* [Fernsteuerung mit Gamecontroller](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#Fernsteuerung-mit-Gamecontroller)
 * [Troubleshooting](https://github.com/teuler/hexbotling/wiki/Testversion-(ferngesteuert)#Troubleshooting)
 
 ## Verkabelung
@@ -55,6 +56,9 @@ CMD_MOVE            = const(2)
 ```
 
 Zentral für den Austausch von Nachrichten (Kommandos und Statusmeldungen) ist das Modul [`messenger.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/robotling_lib/misc/messenger.py). Es stellt die Klasse `Messenger` in einer Version für MicroPython (`MessengerUART`) und einer für Standard-Python (`MessengerCOM`) zur Verfügung. Diese verpackt eine Liste von nummerischen Parametern in eine ASCII-kodierte Repräsentation, die robust und schnell über eine serielle Verbindung verschickt werden kann. 
+
+## Fernsteuerung mit Gamecontroller
+
 
 ## Troubleshooting
 
