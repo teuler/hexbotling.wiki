@@ -59,7 +59,7 @@ Zentral für den Austausch von Nachrichten (Kommandos und Statusmeldungen) ist d
 
 ## Fernsteuerung mit Gamecontroller
 
-Ich verwende einen [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [drahtlos](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). ...
+Ich verwende einen [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [diesen drahtlosen](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). ...
 
 ## Troubleshooting
 
