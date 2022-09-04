@@ -63,7 +63,7 @@ Die Versteuerung ermöglicht ein Python-Skript ([`hexbotling_remote_bluetooth.py
 
 Das Folgende findet in einer Shell (z.B. Powershell) statt:
 
-1. Das Python-Skript benötigt `numpy` und `pygame`; diese Pakete muss man installieren, falls nicht schon vorhanden.
+1. Das Python-Skript benötigt [`numpy`](https://numpy.org/) und [`pygame`](https://www.pygame.org/wiki/GettingStarted); diese Pakete muss man installieren, falls nicht schon vorhanden.
    ```
    pip install numpy, pygame
    ```
@@ -80,17 +80,6 @@ Das Folgende findet in einer Shell (z.B. Powershell) statt:
    Checking for joystick ... Joystick found.
    Ready.
    ```
-
-
-
-
-Auf einem PC - das Betriebssystem sollte egal sein - started man das Python-Skript [`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py). 
-
--p 7
-
-Ich verwende einen [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [diesen drahtlosen](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). ...
-
-https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py
 
 ## Troubleshooting
 
