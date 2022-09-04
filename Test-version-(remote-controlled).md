@@ -114,8 +114,8 @@ The following takes place in a shell (e.g. Powershell):
 
 ## Troubleshooting
 
-- Eine sehr nützliche Anleitung zum Paaren und Einstellen von Bluetoothmodulen wie HC-05 findet man [hier](https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module). Es kann etwas dauern, bis sich die Bluetooth-Module gefunden haben, also etwas warten und nicht gleich die Konfiguration verändern wollen.
-- Wenn `hexbotling_remote_bluetooth.py` den COM-Port nicht findet, muss man schauen, ob nicht ein anderes Programm diesen blockiert (z.B. das `pymakr`-PlugIn in Atom).
+- A very useful guide for pairing and setting up Bluetooth modules like HC-05 can be found [here](https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module). It may take some time for the bluetooth modules to find each other, so wait a bit and don`t want to change the configuration right away.
+- If `hexbotling_remote_bluetooth.py` does not find the COM port, you have to check if another program is blocking it (e.g. the `pymakr` plugin in Atom).
 
 ---
 <p align="center">
