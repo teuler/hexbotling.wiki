@@ -59,7 +59,7 @@ Zentral für den Austausch von Nachrichten (Kommandos und Statusmeldungen) ist d
 
 ## Fernsteuerung mit Gamecontroller
 
-Die Versteuerung ermöglicht ein Python-Skript ([`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py)), das auf einen PC läuft. Es ist unter Windows getestet, sollte aber auch unter anderen Betriebssystemem laufen. Benötigt wird außer den oben genannten Bluetooth-Modulen und dem FTDI-Adapter ein [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [diesen](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). 
+Die Fernsteuerung ermöglicht ein Python-Skript ([`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py)), das auf einen PC läuft. Es ist unter Windows getestet, sollte aber auch unter anderen Betriebssystemem laufen. Benötigt wird außer den oben genannten Bluetooth-Modulen und dem FTDI-Adapter ein [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [diesen](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). 
 
 Das Folgende findet in einer Shell (z.B. Powershell) statt:
 
