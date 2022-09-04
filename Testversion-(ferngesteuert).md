@@ -73,7 +73,7 @@ Das Folgende findet in einer Shell (z.B. Powershell) statt:
    python .\hexbotling_remote_bluetooth.py -p 7
    ```
 
-   Wenn sowohl ein Gamecontroller und der COM-Port gefunden wurde, und auch der Kontakt mit dem Roboter hergestellt werden konnte, sieht man folgenden Ausgabe:
+   Wenn sowohl ein Gamecontroller und der COM-Port gefunden wurde, und auch der Kontakt mit dem Roboter hergestellt werden konnte, sieht man folgenden Ausgabe in der Shell:
 
    ```
    Remote control for Hexabotling via BT (v0.2.0.0)
@@ -84,9 +84,35 @@ Das Folgende findet in einer Shell (z.B. Powershell) statt:
    Ready.
    ```
 
+   In der REPL (d.h. auf der Roboterseite), sollte man folgendes sehen:
+
+   ```
+   >>> 
+   MPY: soft reboot
+   Hexbotling server (servo2040 board, software v0.1.0.0) w/ MicroPython 1.19.0 (rp2)
+   Initializing ...
+   [        GUID] robotling_e6609103c33b9e26         
+   Initializing walk engine ...
+   [        INFO] LED array ready.                   
+   [        INFO] Analog sensors ready.              
+   [        INFO] Servo battery = 5.05 V             
+   [        INFO] Servo manager ready                
+   [        INFO] Gait set to `tripod2`              
+   ... done.
+   [        INFO] Walk engine co-uses core 0.        
+   [        INFO] 31% of 188kB RAM used (112496 bytes freed).
+   [        INFO] UART0 open w/ 115200 Bd.           
+   [        INFO] Wait for ping from server ...      
+   [        INFO] Client responded.                  
+   Ready.
+   Entering loop ...
+   ```
+
+   Nun kann man den Roboter mit dem Gamecontroller steuern. Eine Übersicht über die Befehle zeigt der Knopf "A".
+
 ## Troubleshooting
 
-- Eine sehr nützliche Anleitung zum Paaren und Einstellen von Bluetoothmodulen wie HC-05 findet man [hier](https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module).
+- Eine sehr nützliche Anleitung zum Paaren und Einstellen von Bluetoothmodulen wie HC-05 findet man [hier](https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module). Es kann etwas dauern, bis sich die Bluetooth-Module gefunden haben, also etwas warten und nicht gleich die Konfiguration verändern wollen.
 - Wenn `hexbotling_remote_bluetooth.py` den COM-Port nicht findet, muss man schauen, ob nicht ein anderes Programm diesen blockiert (z.B. das `pymakr`-PlugIn in Atom).
 
 ---
