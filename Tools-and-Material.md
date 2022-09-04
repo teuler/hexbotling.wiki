@@ -23,6 +23,7 @@ Voltage converter | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-
 Small parts | | 1x 330&#8486; resistor<br>1x LED<br>1x 1N5817 Schottky diode (1A, 20V) | |
 | | | |
 Bluetooth-<br>module | 2x | e.g. HC-05 | e.g. [Makershop](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)<br>~5 € per piece | 10 €
+PS3 game controller | 1x | [`pygame`](https://www.pygame.org/news)-compatible | ~15 € | 15 €
 | | | |
 | | | __Mechanical parts__ |
 Ball bearing| 12x | MR63ZZ miniature ball bearing, 3 x 6 x 2.5 mm | e.g. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<br>~8 € for 10 pcs| 16 €
