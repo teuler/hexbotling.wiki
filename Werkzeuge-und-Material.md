@@ -22,7 +22,7 @@ Spannungswandler | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-u
 Kleinteile | | 1x 330&#8486; Widerstand<br>1x LED<br>1x 1N5817 Schottky-Diode (1A, 20V) | |
 | | | |
 Bluetooth-<br>modul | 2x | z.B. HC-05 | z.B. [Makershop](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)<br>ca. 5 € pro Stück | 10 €
-PS3-Gamecontroller | 1x | | | ca. 15 € | 15 €
+PS3-Gamecontroller | 1x | [`pygame`](https://www.pygame.org/news)-kompatibel | ca. 15 € | 15 €
 | | | |
 | | | __Mechanische Teile__ |
 Kugellager | 12x | MR63ZZ Miniatur-Kugellager, 3 x 6 x 2.5 mm | z.B. [Amazon](https://www.amazon.de/gp/product/B078RFDJXP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<br>ca. 8 € für 10 Stück | 16 €
