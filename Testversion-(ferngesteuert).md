@@ -68,7 +68,9 @@ Das Folgende findet in einer Shell (z.B. Powershell) statt:
    ```
    pip install numpy, pygame
    ```
-2. Man wechselt in das Verzeichnis, in dem das Skript liegt. Dort müssen sich auch die Ordner `modules` und `hexbotling` befinden, auf die das Skript zugreifen muss. Das Skript wird gestartet mit folgender Zeile, wobei `-p 7` die Nummer des COM-Ports angibt, an dem das Bluetooth-Modul über den FTDI-Adapter hängt (siehe oben).
+2. Man wechselt in das Verzeichnis, in dem das Skript liegt. Dort müssen sich auch die Ordner `modules` und `hexbotling` befinden, auf die das Skript zugreifen muss. 
+
+3. Das Skript wird mit folgender Zeile gestartet, wobei `-p 7` die Nummer des COM-Ports angibt, an dem das Bluetooth-Modul über den FTDI-Adapter hängt (siehe oben).
    ```
    python .\hexbotling_remote_bluetooth.py -p 7
    ```
