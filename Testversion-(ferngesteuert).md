@@ -25,7 +25,7 @@ Abb. 5.1 - Verkabelung der Testversion des Roboters.  |
 
 ## MicroPython-Code
 
-Der MicroPython-Code findet sich im Ordner [`code/micropython-server`](https://github.com/teuler/hexbotling/tree/main/code/micropython-server). Wenn [`main.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/main.py) automatisch startet, bringt es den Roboter in eine neutrale Position und wartet auf Kommandos via `UART0`. Eintreffende Kommandos werden verarbeitet; der Roboter antwortet mit einer Statusmeldung (`CMD_STA`).  
+Der MicroPython-Code findet sich im Ordner [`code/hexbotling`](https://github.com/teuler/hexbotling/tree/main/code/hexbotling). Wenn [`main.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/main.py) automatisch startet, bringt es den Roboter in eine neutrale Position und wartet auf Kommandos via `UART0`. Eintreffende Kommandos werden verarbeitet; der Roboter antwortet mit einer Statusmeldung (`CMD_STA`).  
 
 Der aktuelle Satz von Kommandos ist in [`hbxl_global.py`](https://github.com/teuler/hexbotling/blob/main/code/micropython-server/hxbl_global.py) beschrieben:
 ```
@@ -59,11 +59,41 @@ Zentral für den Austausch von Nachrichten (Kommandos und Statusmeldungen) ist d
 
 ## Fernsteuerung mit Gamecontroller
 
+Die Versteuerung ermöglicht ein Python-Skript ([`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py)), das auf einen PC läuft. Es ist unter Windows getestet, sollte aber auch unter anderen Betriebssystemem laufen. Das folgende findet in einer Shell (z.B. Powershell) statt:
+
+1. Das Python-Skript benötigt `numpy` und `pygame`; diese Pakete muss man installieren, falls nicht schon vorhanden.
+   ```
+   pip install numpy, pygame
+   ```
+2. Man wechselt in das Verzeichnis, in dem das Skript liegt. Dort müssen sich auch die Ordner `modules` und `hexbotling` befinden, auf die das Skript zugreifen muss. Das Skript wird gestartet mit folgender Zeile, wobei `-p 7` die Nummer des COM-Ports angibt, an dem das Bluetooth-Modul über den „FTDI-Adapter“ hängt (siehe oben).
+   ```
+   python .\hexbotling_remote_bluetooth.py -p 7
+   ```
+   Wenn sowohl ein Gamecontroller und der COM-Port gefunden wurde, und auch der Kontakt mit dem Roboter hergestellt werden konnte, sieht man folgenden Ausgabe:
+   ```
+   Remote control for Hexabotling via BT (v0.2.0.0)
+   Opening COM port ... COM7 open w/ 115200 Bd.
+   Pinging server ...
+   Server responded.
+   Checking for joystick ... Joystick found.
+   Ready.
+   ```
+
+
+
+
+Auf einem PC - das Betriebssystem sollte egal sein - started man das Python-Skript [`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py). 
+
+-p 7
+
 Ich verwende einen [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [diesen drahtlosen](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). ...
+
+https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py
 
 ## Troubleshooting
 
 - Eine sehr nützliche Anleitung zum Paaren und Einstellen von Bluetoothmodulen wie HC-05 findet man [hier](https://wolles-elektronikkiste.de/hc-05-und-hc-06-bluetooth-module).
+- Wenn `hexbotling_remote_bluetooth.py` den COM-Port nicht findet, muss man schauen, ob nicht ein anderes Programm diesen blockiert (z.B. das `pymakr`-PlugIn in Atom).
 
 ---
 <p align="center">
