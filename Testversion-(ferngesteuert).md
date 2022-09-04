@@ -13,7 +13,7 @@ Um die Bewegungen des Roboters zu optimieren und das Kommando-Protokoll zu entwi
 
 * __Spannungsversorgung des Mikrocontrollers__ - Der `5V`-Pin ist mit einem der `(+)`-Pins der Servoleiste verbunden. Eine Schottky-Diode sorgt dafür, dass kein nennenswerter Strom vom USB-Abschluss in Richtung Servoakkus fließt.
 
-* __Bluetooth-Verbindung__ - Ein Bluetooth-Modul (z.B. [HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)) wird ebenfalls über die Servoleiste mit Strom versorgt und kommuniziert mit dem Mikrocontroller über die GPIO-Pins `12` (-> `TXD`) und `13` (-> `RXD`). Über diese lässt sich beim rp2040-Controller der UART-Port `0` ansprechen. Das Gegenstück des Moduls ist über ein USB-UART-Interface ([„FTDI-Adapter“](https://de.wikipedia.org/wiki/FTDI)) mit dem PC verbunden.
+* __Bluetooth-Verbindung__ - Ein Bluetooth-Modul (z.B. [HC-05](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)) wird ebenfalls über die Servoleiste mit Strom versorgt und kommuniziert mit dem Mikrocontroller über die GPIO-Pins `12` (-> `TXD`) und `13` (-> `RXD`). Über diese lässt sich beim rp2040-Controller der UART-Port `0` ansprechen. Das Gegenstück des Moduls ist über ein USB-UART-Interface (["FTDI-Adapter"](https://de.wikipedia.org/wiki/FTDI)) mit dem PC verbunden.
 
 * __LED__ - Eine LED ist über einen Widerstand an `GPIO17` angeschlossen. Sie ist für das Debuggen nützlich, z.B. um zu visualisieren, wann der Roboter ein neues Kommando bekommen hat und wie lange es dauerte, es zu verarbeiten. Hierfür sind die LEDs des servo2040-Boards wegen des Overheads bei deren Ansteuerung nicht gut geeignet.
 
@@ -59,19 +59,22 @@ Zentral für den Austausch von Nachrichten (Kommandos und Statusmeldungen) ist d
 
 ## Fernsteuerung mit Gamecontroller
 
-Die Versteuerung ermöglicht ein Python-Skript ([`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py)), das auf einen PC läuft. Es ist unter Windows getestet, sollte aber auch unter anderen Betriebssystemem laufen. Benötigt wird außer den oben genannten Bluetooth-Modulen und dem "FTDI"-Adapter ein [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [diesen drahtlosen](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). 
+Die Versteuerung ermöglicht ein Python-Skript ([`hexbotling_remote_bluetooth.py`](https://github.com/teuler/hexbotling/blob/main/code/hexbotling_remote_bluetooth.py)), das auf einen PC läuft. Es ist unter Windows getestet, sollte aber auch unter anderen Betriebssystemem laufen. Benötigt wird außer den oben genannten Bluetooth-Modulen und dem FTDI-Adapter ein [pygame](https://www.pygame.org/wiki/GettingStarted)-kompatiblen PS3 Controller (z.B. [diesen](https://www.amazon.de/gp/product/B07J4G4L5T/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)). 
 
 Das Folgende findet in einer Shell (z.B. Powershell) statt:
 
 1. Das Python-Skript benötigt [`numpy`](https://numpy.org/) und [`pygame`](https://www.pygame.org/wiki/GettingStarted); diese Pakete muss man installieren, falls nicht schon vorhanden.
+
    ```
    pip install numpy, pygame
    ```
-2. Man wechselt in das Verzeichnis, in dem das Skript liegt. Dort müssen sich auch die Ordner `modules` und `hexbotling` befinden, auf die das Skript zugreifen muss. Das Skript wird gestartet mit folgender Zeile, wobei `-p 7` die Nummer des COM-Ports angibt, an dem das Bluetooth-Modul über den „FTDI-Adapter“ hängt (siehe oben).
+2. Man wechselt in das Verzeichnis, in dem das Skript liegt. Dort müssen sich auch die Ordner `modules` und `hexbotling` befinden, auf die das Skript zugreifen muss. Das Skript wird gestartet mit folgender Zeile, wobei `-p 7` die Nummer des COM-Ports angibt, an dem das Bluetooth-Modul über den FTDI-Adapter hängt (siehe oben).
    ```
    python .\hexbotling_remote_bluetooth.py -p 7
    ```
+
    Wenn sowohl ein Gamecontroller und der COM-Port gefunden wurde, und auch der Kontakt mit dem Roboter hergestellt werden konnte, sieht man folgenden Ausgabe:
+
    ```
    Remote control for Hexabotling via BT (v0.2.0.0)
    Opening COM port ... COM7 open w/ 115200 Bd.
