@@ -23,7 +23,7 @@ Voltage converter | 1x | [U3V70F5](https://www.pololu.com/product/2891) 5V step-
 Small parts | | 1x 330&#8486; resistor<br>1x LED<br>1x 1N5817 Schottky diode (1A, 20V) | |
 | | | |
 Bluetooth-<br>module | 2x | e.g. HC-05 | e.g. [Makershop](https://www.makershop.de/module/kommunikation-module/hc-05-bluetooth/)<br>~5 € per piece | 10 €
-"FTDI" module | 1x | USB-TTL (USB-UART) serial modul (3.3V / 5V) | ~6 € | 6 €
+"FTDI" module | 1x | USB-TTL (USB-UART) serial module (3.3V / 5V) | ~6 € | 6 €
 PS3 game controller | 1x | [`pygame`](https://www.pygame.org/news)-compatible | ~15 € | 15 €
 | | | |
 | | | __Mechanical parts__ |
