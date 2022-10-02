@@ -6,8 +6,8 @@
 * [Fritzing](https://fritzing.org/) für den Entwurf der Platine
 * [FreeCAD](https://www.freecadweb.org/) für die Konstruktion der 3D-Objekte
 * Die Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
-* Lötstation
-* das übliche Werkzeuge (Seitenschneider, Rundzangen, Kabelzange, ein Satz Schraubendreher, etc)
+* Das übliche Werkzeuge (Seitenschneider, Rundzangen, Kabelzange, ein Satz Schraubendreher, etc)
+* Eine einfache Lötstation
 
 ## Material
 
