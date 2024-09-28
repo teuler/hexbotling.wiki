@@ -15,7 +15,7 @@ Verbunden werden die Elemente eines Beines mit jeweils einer Klammer, die am Ser
 
 Abb. 2.1 - Entwurf eines Beins in OpenSCAD   |
 :--|
-[<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png" align="centre" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png) |
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png" align="centre" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_design_2.png) |
 
 <br>
 
